@@ -1,0 +1,83 @@
+[
+ {
+  "id": "usgs_shakemap",
+  "name": "USGS ShakeMap grids: 2015 Gorkha M7.8 (us20002926), 2015 Dolakha M7.3 (us20002ejl), 2023 Jajarkot M5.7 (us7000l8p5)",
+  "publisher": "U.S. Geological Survey, Earthquake Hazards Program",
+  "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us20002926/shakemap",
+  "license": "Public domain (USGS)",
+  "year": 2023,
+  "notes": "grid.xml (MMI, PGA) via the ComCat event detail feed; per-hex maximum over grid nodes."
+ },
+ {
+  "id": "usgs_comcat",
+  "name": "USGS ANSS Comprehensive Earthquake Catalog (ComCat), M>=4.5, 1900-2026",
+  "publisher": "U.S. Geological Survey",
+  "url": "https://earthquake.usgs.gov/fdsnws/event/1/",
+  "license": "Public domain (USGS)",
+  "year": 2026,
+  "notes": "Query box 79.5-88.8E, 25.8-31.0N; includes ISC-GEM historical events. Points keep all M>=5 in the box (in_nepal flag)."
+ },
+ {
+  "id": "bipad_incidents",
+  "name": "BIPAD Portal disaster incident records",
+  "publisher": "Government of Nepal, National Disaster Risk Reduction and Management Authority (NDRRMA) / MoHA",
+  "url": "https://bipadportal.gov.np/api/v1/incident/",
+  "license": "Open government data (BIPAD Portal terms)",
+  "year": 2026,
+  "notes": "65,653 incidents downloaded 2026-11-26 (2011-2026). Tables use 2011-2025, BIPAD 'natural' hazards excluding earthquakes; location = incident point (else ward centroid) -> HDX local level polygon."
+ },
+ {
+  "id": "moha_eq2015",
+  "name": "Nepal: Official figures for casualties and damage (2015 earthquake), by district",
+  "publisher": "Ministry of Home Affairs / NEOC and Nepal Police, via HDX",
+  "url": "https://data.humdata.org/dataset/official-figures-for-casualties-and-damage",
+  "license": "HDX (public)",
+  "year": 2015,
+  "notes": "Google Sheet export, figures as of 2015-06-05 (deaths 8,712; final govt toll later 8,970). Column PublicBuild_Damage (505,577 nationally) matches MoHA's count of fully damaged private houses and is used as eq2015_houses_destroyed. 75 old districts: Nawalparasi and Rukum split to the new East/West districts by area (derived)."
+ },
+ {
+  "id": "nasa_lhasa_susc",
+  "name": "Global Landslide Susceptibility Map (LHASA), 2023 release",
+  "publisher": "NASA Goddard Space Flight Center",
+  "url": "https://gpm.nasa.gov/landslides/data.php",
+  "license": "NASA open data (public domain)",
+  "year": 2023,
+  "notes": "global-landslide-susceptibility-map-2-27-23.tif, 30 arc-second, classes 1 (very low) .. 5 (very high). Stanley & Kirschbaum (2017) method."
+ },
+ {
+  "id": "jrc_glofas_flood_hazard",
+  "name": "Global river flood hazard maps v2.1, 100-year return period (depth)",
+  "publisher": "European Commission JRC / Copernicus Emergency Management Service (GloFAS)",
+  "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/CEMS-GLOFAS/flood_hazard/",
+  "license": "CC BY 4.0",
+  "year": 2024,
+  "notes": "Tiles ID192_N30_E80 and ID191_N40_E80, 3 arc-second (~90 m). River (fluvial) flooding only."
+ },
+ {
+  "id": "icimod_glof_2011",
+  "name": "Glacial Lakes and Glacial Lake Outburst Floods in Nepal",
+  "publisher": "ICIMOD (International Centre for Integrated Mountain Development)",
+  "url": "https://lib.icimod.org/record/27755",
+  "license": "ICIMOD publication (cite)",
+  "year": 2011,
+  "notes": "transcribed: names of the 6 Category I potentially dangerous glacial lakes (Imja Tsho, Tsho Rolpa, Lower Barun, Lumding Tsho, Thulagi, West Chamjang). Locations from OSM (foundation rivers.json; Thulagi = OSM 'Dona Lake' via Nominatim). West Chamjang not located in OSM and omitted."
+ },
+ {
+  "id": "hdx_cod_ps_npl",
+  "name": "Nepal - Subnational Population Statistics (COD-PS), 2023",
+  "publisher": "OCHA / HDX (based on NSO Census 2021 projections)",
+  "url": "https://data.humdata.org/dataset/cod-ps-npl",
+  "license": "CC BY-IGO",
+  "year": 2023,
+  "notes": "District T_TL used only as the denominator for per-capita disaster rates."
+ },
+ {
+  "id": "derived_hazards",
+  "name": "Nepal Civ derived hazard indices",
+  "publisher": "Nepal Civ pipeline (pipeline/hazards.py)",
+  "url": "pipeline/hazards.py",
+  "license": "CC BY 4.0",
+  "year": 2026,
+  "notes": "hazard_score, civ_disaster, disaster_index: formulas in field descriptions and pipeline/hazards.py."
+ }
+]

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nepal Civ Build Status</title>
+<style>
+  body { margin:0; background:#1b1712; color:#f1e6cf; font:15px/1.5 Georgia, serif; padding:20px 16px; }
+  h1 { color:#ffd27a; margin:0 0 4px; font-size:22px; }
+  .sub { color:#b9a888; font-size:13px; margin-bottom:18px; }
+  .stage { background:#2a231a; border:1px solid #6b5636; border-radius:8px; padding:10px 14px; margin-bottom:10px; max-width:720px; }
+  .stage b { font-size:16px; }
+  .files { color:#b9a888; font-size:12px; margin-top:4px; word-break:break-all; }
+  .done { border-color:#3c9a55; } .run { border-color:#e0a030; } .wait { opacity:.6; }
+  a { color:#ffd27a; }
+</style>
+</head>
+<body>
+<h1>Nepal Civ — build status</h1>
+<div class="sub">Refreshes every 20 seconds · last check <span id="t">…</span> · <a href="index.html">grid preview</a> · <a href="../web/">full app (when ready)</a></div>
+<div id="out"></div>
+<script>
+const STAGES = [
+  ['Design (study USA app, plan Nepal)', '../docs/', f => f.includes('NEPAL_DESIGN.md')],
+  ['Foundation: hex grid + terrain + rivers', '../data/layers/', f => f.includes('terrain.json')],
+  ['Data: people (census, population)', '../data/layers/', f => f.includes('people.json')],
+  ['Data: economy (GDP, agriculture, industry)', '../data/layers/', f => f.includes('economy.json')],
+  ['Data: infrastructure (roads, hydropower, airports)', '../data/layers/', f => f.includes('infrastructure.json')],
+  ['Data: nature & culture (parks, peaks, temples)', '../data/layers/', f => f.includes('nature_culture.json')],
+  ['Data: hazards (earthquakes, floods, landslides)', '../data/layers/', f => f.includes('hazards.json')],
+  ['Web app built', '../web/', f => f.includes('index.html')],
+  ['Review + fixes (final screenshots)', '../docs/screens/', f => f.includes('final_desktop.png')],
+];
+async function list(dir) {
+  try { const r = await fetch(dir, {cache:'no-store'}); if (!r.ok) return [];
+    const html = await r.text(); return [...html.matchAll(/href="([^"?]+)"/g)].map(m => decodeURIComponent(m[1])); }
+  catch { return []; }
+}
+async function check() {
+  const cache = {}; let firstPending = true, html = '';
+  for (const [name, dir, ok] of STAGES) {
+    cache[dir] ??= await list(dir);
+    const files = cache[dir], done = files.some(ok);
+    const parallelData = name.startsWith('Data:') && cache['../data/layers/'].some(f => f.includes('terrain.json'));
+    const running = !done && (firstPending || parallelData);
+    let cls = done ? 'done' : (running ? 'run' : 'wait'), icon = done ? '✅' : (running ? '⏳' : '⏸');
+    if (!done && !name.startsWith('Data:')) firstPending = false;
+    if (!done && name.startsWith('Data:')) firstPending = firstPending && false;
+    html += `<div class="stage ${cls}"><b>${icon} ${name}</b>${files.length ? `<div class="files">${dir.replace('../','')}: ${files.join(', ')}</div>` : ''}</div>`;
+  }
+  document.getElementById('out').innerHTML = html;
+  document.getElementById('t').textContent = new Date().toLocaleTimeString();
+}
+check(); setInterval(check, 20000);
+</script>
+</body>
+</html>

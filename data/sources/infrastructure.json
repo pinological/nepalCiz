@@ -1,0 +1,38 @@
+[
+ {
+  "id": "osm_geofabrik_nepal",
+  "name": "OpenStreetMap Nepal extract (roads, railways, power, health, education, banks, aerodromes)",
+  "publisher": "OpenStreetMap contributors / Geofabrik GmbH",
+  "url": "https://download.geofabrik.de/asia/nepal.html",
+  "license": "ODbL 1.0",
+  "year": 2026,
+  "notes": "nepal-latest.osm.pbf downloaded 2026-11-26; completeness varies by area"
+ },
+ {
+  "id": "wiki_power_stations_nepal",
+  "name": "List of power stations in Nepal (operating hydro, solar, thermal, under-construction hydro)",
+  "publisher": "Wikipedia (compiled from NEA / DoED / IPPAN)",
+  "url": "https://en.wikipedia.org/wiki/List_of_power_stations_in_Nepal",
+  "license": "CC BY-SA 4.0",
+  "year": 2026,
+  "notes": "operating hydro table totals ~3,242 MW"
+ },
+ {
+  "id": "wiki_airports_nepal",
+  "name": "List of airports in Nepal (CAAN airports, coordinates, 2024 passengers for international airports)",
+  "publisher": "Wikipedia (compiled from CAAN)",
+  "url": "https://en.wikipedia.org/wiki/List_of_airports_in_Nepal",
+  "license": "CC BY-SA 4.0",
+  "year": 2026,
+  "notes": ""
+ },
+ {
+  "id": "wiki_universities_nepal",
+  "name": "List of universities in Nepal (location, student enrollment)",
+  "publisher": "Wikipedia (compiled from UGC Nepal)",
+  "url": "https://en.wikipedia.org/wiki/List_of_universities_in_Nepal",
+  "license": "CC BY-SA 4.0",
+  "year": 2026,
+  "notes": "enrollment counted at university HQ, not by campus"
+ }
+]

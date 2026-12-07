@@ -1,0 +1,1 @@
+spr_rock_mtn_b,spr_rock_mtn_c,spr_rock_mtn_d,spr_desert_mtn_a,spr_desert_mtn_b,spr_desert_mtn_c,spr_peak_d,spr_peak_e,spr_hill_c,spr_hill_d

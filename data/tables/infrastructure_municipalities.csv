@@ -1,0 +1,776 @@
+muni_code,muni_name,type,district_code,area_km2,road_km,km_trunk_primary,road_density,n_hospital,n_health_post,n_school,n_college,n_university,n_bank,n_atm,n_fuel,n_comm_tower,hydro_mw
+NP0101301,Phungling,Municipality,NP0101,125.18,251.3,14.5,2.008,1,0,11,0,0,6,0,0,0,0.0
+NP0101401,Phaktanlung,Rural Municipality,NP0101,1852.13,101.3,0.0,0.055,0,0,1,0,0,0,0,0,0,0.0
+NP0101402,Mikwakhola,Rural Municipality,NP0101,441.65,52.3,0.0,0.118,0,0,0,0,0,0,0,0,0,0.0
+NP0101403,Sirijanga,Rural Municipality,NP0101,479.39,126.6,0.0,0.264,0,0,2,0,0,0,0,0,0,0.0
+NP0101404,Meringden,Rural Municipality,NP0101,209.73,64.4,0.0,0.307,0,0,0,0,0,0,0,0,0,0.0
+NP0101405,Maiwakhola,Rural Municipality,NP0101,137.44,56.5,0.0,0.411,0,0,29,0,0,0,0,0,0,0.0
+NP0101406,Aatharai Tribeni,Rural Municipality,NP0101,88.56,129.4,0.0,1.461,0,0,0,0,0,0,0,0,0,0.0
+NP0101407,Pathivara Yangwarak,Rural Municipality,NP0101,92.47,151.7,9.1,1.641,0,0,3,0,0,0,0,0,0,0.0
+NP0101408,Sidingba,Rural Municipality,NP0101,205.27,77.7,0.0,0.379,0,0,0,0,0,0,0,0,0,0.0
+NP0102301,Phidim,Municipality,NP0102,191.86,491.4,46.3,2.561,2,0,8,0,0,6,0,1,0,0.0
+NP0102401,Hilihan,Rural Municipality,NP0102,122.62,339.6,42.3,2.77,1,0,1,0,0,0,1,0,0,14.9
+NP0102402,Yangbarak,Rural Municipality,NP0102,207.62,217.9,9.4,1.05,0,0,0,0,0,0,0,0,0,0.0
+NP0102403,Falelung,Rural Municipality,NP0102,206.41,307.8,0.0,1.491,0,0,0,0,0,0,0,0,0,0.0
+NP0102404,Kummayak,Rural Municipality,NP0102,128.91,241.6,17.1,1.874,0,1,2,0,0,0,0,0,0,0.0
+NP0102405,Falgunanda,Rural Municipality,NP0102,107.19,231.2,8.8,2.157,0,0,0,0,0,0,0,0,0,0.0
+NP0102406,Tumbewa,Rural Municipality,NP0102,117.01,206.3,0.0,1.763,0,0,0,0,0,0,0,0,0,0.0
+NP0102407,Miklajung,Rural Municipality,NP0102,166.11,302.1,0.0,1.819,2,1,1,0,0,0,0,0,0,0.0
+NP0103301,Deumai,Municipality,NP0103,191.12,398.5,10.8,2.085,1,0,10,0,0,2,0,0,0,0.0
+NP0103302,Illam,Municipality,NP0103,172.71,547.8,52.4,3.172,4,0,51,1,0,47,12,1,0,48.87
+NP0103303,Suryodaya,Municipality,NP0103,224.66,768.9,41.8,3.423,1,3,15,0,0,7,1,1,0,0.0
+NP0103304,Mai,Municipality,NP0103,263.2,372.1,0.0,1.414,2,1,10,1,0,2,0,0,0,0.0
+NP0103401,Fakfokathum,Rural Municipality,NP0103,108.44,253.1,0.0,2.334,1,1,6,0,0,0,0,0,0,0.0
+NP0103402,Sandakpur,Rural Municipality,NP0103,155.45,242.4,0.0,1.559,0,0,1,0,0,0,0,0,0,0.0
+NP0103403,Mai Jogmai,Rural Municipality,NP0103,135.26,276.0,0.0,2.041,0,0,5,0,0,0,0,0,0,6.1
+NP0103404,Chulachuli,Rural Municipality,NP0103,108.12,193.8,0.0,1.792,0,0,0,0,0,0,0,0,1,0.0
+NP0103405,Mangsebung,Rural Municipality,NP0103,171.86,200.3,0.0,1.165,0,0,0,0,0,0,0,0,0,0.0
+NP0103406,Rong,Rural Municipality,NP0103,154.46,332.4,14.6,2.152,0,0,2,0,0,0,0,0,0,0.0
+NP0104301,Damak,Municipality,NP0104,70.64,500.3,7.0,7.082,16,17,92,2,0,73,1,5,0,0.0
+NP0104302,Shivasatakshi,Municipality,NP0104,144.98,617.3,9.7,4.258,1,1,9,2,0,19,0,1,0,0.0
+NP0104303,Kankai,Municipality,NP0104,78.82,371.5,8.3,4.713,0,0,4,0,0,16,0,1,0,0.0
+NP0104304,Arjundhara,Municipality,NP0104,109.46,548.8,1.6,5.014,4,12,25,0,0,12,1,1,0,0.0
+NP0104305,Mechinagar,Municipality,NP0104,191.86,881.0,23.7,4.592,5,1,66,1,0,45,4,4,0,0.0
+NP0104306,Gauradaha,Municipality,NP0104,149.42,500.6,18.4,3.35,0,0,3,0,0,16,0,0,1,0.0
+NP0104307,Birtamod,Municipality,NP0104,77.95,565.3,21.4,7.252,10,3,35,3,0,74,3,6,0,0.0
+NP0104308,Bhadrapur,Municipality,NP0104,95.98,572.0,36.4,5.96,3,1,72,0,0,37,0,1,1,0.0
+NP0104401,Kamal,Rural Municipality,NP0104,104.24,391.0,13.6,3.751,1,0,5,1,0,12,0,0,0,0.0
+NP0104402,Buddhashanti,Rural Municipality,NP0104,79.47,363.1,13.2,4.569,3,0,10,0,0,22,0,2,0,0.0
+NP0104403,Gauriganj,Rural Municipality,NP0104,101.02,349.8,16.8,3.463,0,0,0,0,0,4,0,0,0,0.0
+NP0104404,Jhapa,Rural Municipality,NP0104,93.79,407.8,13.2,4.348,0,0,1,0,0,6,0,0,0,0.0
+NP0104405,Barhadashi,Rural Municipality,NP0104,80.03,304.9,4.6,3.81,1,0,3,0,0,8,1,0,0,0.0
+NP0104406,Haldibari,Rural Municipality,NP0104,116.9,339.0,9.8,2.9,0,1,14,0,1,7,0,0,0,0.0
+NP0104407,Kachanakawal,Rural Municipality,NP0104,109.24,461.0,12.2,4.22,0,1,1,0,0,9,0,0,0,0.0
+NP0105101,Biratnagar,Metropolitan City,NP0105,76.82,783.6,63.4,10.2,29,2,131,13,6,117,4,4,0,0.0
+NP0105301,Letang,Municipality,NP0105,218.62,393.3,0.0,1.799,0,0,0,0,0,10,1,0,0,0.0
+NP0105302,Sundarharaicha,Municipality,NP0105,109.88,550.0,11.6,5.005,1,1,18,4,0,48,1,3,2,0.0
+NP0105303,Belbari,Municipality,NP0105,132.44,434.4,9.2,3.28,1,0,5,0,0,0,0,1,0,0.0
+NP0105304,Pathari Shanishchare,Municipality,NP0105,79.38,413.2,5.1,5.205,0,0,0,1,0,22,1,0,0,0.0
+NP0105305,Urlabari,Municipality,NP0105,74.39,384.1,15.0,5.163,3,0,45,1,0,33,1,1,0,0.0
+NP0105306,Rangeli,Municipality,NP0105,111.47,372.0,7.1,3.337,0,1,1,0,0,19,0,0,0,0.0
+NP0105307,Sunwarshi,Municipality,NP0105,106.09,347.8,6.8,3.278,0,1,13,0,0,11,0,1,0,0.0
+NP0105308,Ratuwamai,Municipality,NP0105,141.72,531.7,26.9,3.752,0,1,3,1,0,20,0,0,0,0.0
+NP0105401,Kerabari,Rural Municipality,NP0105,219.26,360.6,0.0,1.645,0,0,1,0,0,7,0,0,0,0.0
+NP0105402,Miklajung,Rural Municipality,NP0105,158.51,379.4,0.0,2.394,0,0,2,0,0,7,0,0,0,0.0
+NP0105403,Kanepokhari,Rural Municipality,NP0105,82.07,296.2,4.6,3.609,0,0,5,1,0,12,0,0,0,0.0
+NP0105404,Budhiganga,Rural Municipality,NP0105,56.28,295.4,11.6,5.249,1,0,2,1,0,24,0,1,0,0.0
+NP0105405,Gramthan,Rural Municipality,NP0105,71.65,247.1,1.6,3.449,0,0,1,0,0,16,0,0,0,0.0
+NP0105406,Katahari,Rural Municipality,NP0105,51.46,192.4,7.1,3.739,0,0,0,0,0,0,0,0,0,0.0
+NP0105407,Jahada,Rural Municipality,NP0105,62.22,207.4,0.0,3.333,0,0,0,0,0,0,0,0,0,0.0
+NP0105408,Dhanapalthan,Rural Municipality,NP0105,70.08,238.5,9.5,3.403,0,0,2,0,0,0,0,1,0,0.0
+NP0106201,Dharan,Sub-Metropolitan City,NP0106,192.15,718.1,36.5,3.737,6,11,44,2,0,66,3,0,1,0.0
+NP0106202,Itahari,Sub-Metropolitan City,NP0106,93.55,669.7,27.5,7.159,4,4,23,5,0,94,4,2,0,0.0
+NP0106301,Barahachhetra,Municipality,NP0106,221.59,571.9,11.8,2.581,3,9,89,0,0,8,0,0,0,0.0
+NP0106302,Ramdhuni,Municipality,NP0106,91.49,323.2,5.1,3.533,0,0,2,0,0,21,0,1,1,0.0
+NP0106303,Inaruwa,Municipality,NP0106,77.74,308.8,8.0,3.972,1,0,11,0,0,23,1,4,0,0.0
+NP0106304,Duhabi,Municipality,NP0106,67.59,293.5,8.3,4.342,1,19,56,0,0,22,1,0,0,0.0
+NP0106401,Koshi,Rural Municipality,NP0106,75.83,226.9,18.5,2.992,0,1,2,0,0,0,0,1,0,0.0
+NP0106402,Bhokraha Narsingh,Rural Municipality,NP0106,63.24,194.8,5.6,3.08,0,0,1,0,0,0,0,1,0,0.0
+NP0106403,Gadhi,Rural Municipality,NP0106,66.92,231.2,0.0,3.455,0,7,38,0,0,0,0,0,0,0.0
+NP0106404,Harinagar,Rural Municipality,NP0106,52.18,166.2,0.0,3.185,0,0,0,0,0,0,0,0,0,0.0
+NP0106405,Dewangunj,Rural Municipality,NP0106,53.44,209.7,3.5,3.924,0,0,0,0,0,0,0,0,0,0.0
+NP0106406,Barju,Rural Municipality,NP0106,69.27,266.9,8.1,3.853,0,7,41,0,0,0,0,0,0,0.0
+NP0106595,Koshi Tappu (protected area),Protected Area,NP0106,66.89,6.2,0.0,0.093,0,0,0,0,0,0,0,0,0,0.0
+NP0107301,Mahalaxmi,Municipality,NP0107,129.07,296.8,13.2,2.3,0,1,1,0,0,0,0,0,0,0.0
+NP0107302,Pakhribas,Municipality,NP0107,143.95,257.4,21.9,1.788,2,0,2,1,0,0,0,0,0,0.0
+NP0107303,Dhankuta,Municipality,NP0107,110.57,329.6,34.6,2.981,5,9,54,2,0,24,1,1,1,0.0
+NP0107401,Shahidbhumi,Rural Municipality,NP0107,99.32,141.3,0.0,1.423,0,0,0,0,0,0,0,0,0,0.0
+NP0107402,Chhathar Jorpati,Rural Municipality,NP0107,102.56,188.8,10.8,1.841,0,0,1,0,0,0,0,0,0,0.0
+NP0107403,Sangurigadhi,Rural Municipality,NP0107,166.03,275.0,18.5,1.656,0,0,0,0,0,0,0,0,0,0.0
+NP0107404,Chaubise,Rural Municipality,NP0107,147.2,249.6,0.0,1.696,0,0,0,0,0,0,0,0,0,0.0
+NP0108301,Laligurans,Municipality,NP0108,90.02,196.9,17.7,2.187,1,0,14,1,0,0,0,0,0,0.0
+NP0108302,Myanglung,Municipality,NP0108,99.93,225.8,21.5,2.26,1,0,7,0,0,1,2,0,0,0.0
+NP0108401,Menchhayayem,Rural Municipality,NP0108,69.9,72.2,0.0,1.033,0,0,2,0,0,0,0,0,0,0.0
+NP0108402,Phedap,Rural Municipality,NP0108,110.51,242.2,38.9,2.192,0,0,4,0,0,0,0,0,0,0.0
+NP0108403,Aatharai,Rural Municipality,NP0108,166.56,344.7,39.1,2.07,0,1,6,0,0,1,0,0,0,0.0
+NP0108404,Chhathar,Rural Municipality,NP0108,133.56,237.7,0.0,1.78,0,0,0,0,0,0,0,0,0,0.0
+NP0109301,Khandabari,Municipality,NP0109,122.5,392.0,33.7,3.2,0,0,2,0,0,1,2,1,0,0.0
+NP0109302,Panchakhapan,Municipality,NP0109,147.68,271.7,0.0,1.84,0,14,43,0,0,0,0,0,0,0.0
+NP0109303,Chainapur,Municipality,NP0109,223.13,435.4,12.1,1.951,1,0,4,0,0,0,0,0,0,0.0
+NP0109304,Dharmadevi,Municipality,NP0109,132.5,307.3,5.3,2.319,0,0,0,0,0,1,0,0,0,0.0
+NP0109305,Madi,Municipality,NP0109,109.82,220.6,0.0,2.009,1,0,4,2,1,0,0,0,0,14.9
+NP0109401,Makalu,Rural Municipality,NP0109,1191.73,134.0,22.5,0.112,0,0,1,0,0,0,0,0,0,0.0
+NP0109402,Bhotkhola,Rural Municipality,NP0109,731.53,84.9,3.5,0.116,0,0,0,0,0,0,0,0,0,0.0
+NP0109403,Silichong,Rural Municipality,NP0109,500.88,19.6,0.0,0.039,0,0,0,0,0,0,0,0,0,0.0
+NP0109404,Chichila,Rural Municipality,NP0109,88.33,153.8,12.0,1.741,0,0,0,0,0,0,0,0,0,0.0
+NP0109405,Sabhapokhari,Rural Municipality,NP0109,221.53,101.1,0.0,0.456,0,0,1,0,0,0,0,0,0,0.0
+NP0110301,Shadananda,Municipality,NP0110,240.64,316.8,0.0,1.316,0,0,2,0,0,0,0,0,0,0.0
+NP0110302,Bhojpur,Municipality,NP0110,159.19,227.0,35.2,1.426,2,0,0,1,0,9,3,2,0,12.7
+NP0110401,Salpa Silichho,Rural Municipality,NP0110,192.95,71.0,0.0,0.368,0,0,1,0,0,0,0,0,0,0.0
+NP0110402,Temkemaiyum,Rural Municipality,NP0110,173.08,149.4,23.1,0.863,0,0,0,0,0,0,0,0,0,0.0
+NP0110403,Arun,Rural Municipality,NP0110,154.41,125.9,33.7,0.815,1,0,10,0,0,0,0,1,0,0.0
+NP0110404,Ramprasad Rai,Rural Municipality,NP0110,158.11,166.0,0.0,1.05,0,0,0,0,0,0,0,0,0,0.0
+NP0110405,Pauwa Dunma,Rural Municipality,NP0110,118.6,57.5,11.8,0.485,0,0,1,0,0,0,0,0,0,0.0
+NP0110406,Aamchowk,Rural Municipality,NP0110,184.32,118.7,0.0,0.644,0,0,0,0,0,0,0,0,0,0.0
+NP0110407,Hatuwagadhi,Rural Municipality,NP0110,142.3,125.3,0.0,0.881,1,0,2,0,0,0,0,0,0,0.0
+NP0111301,Solu Dhudhakunda,Municipality,NP0111,564.27,390.7,38.0,0.692,4,0,12,0,0,2,0,1,1,19.8
+NP0111401,Khumbu Pasanglhamu,Rural Municipality,NP0111,1536.69,36.0,0.0,0.023,3,6,5,0,0,6,9,0,2,0.0
+NP0111402,Mahakulung,Rural Municipality,NP0111,646.88,51.9,0.0,0.08,0,0,1,0,0,0,0,0,1,0.0
+NP0111403,Likhu Pike,Rural Municipality,NP0111,124.23,121.4,0.0,0.977,0,0,2,0,0,0,0,0,0,77.0
+NP0111404,Mapya Dudhkoshi,Rural Municipality,NP0111,167.42,119.4,0.0,0.713,0,0,0,0,0,0,0,0,0,0.0
+NP0111405,Necha Salyan,Rural Municipality,NP0111,67.43,161.4,0.0,2.394,0,0,0,0,0,0,0,0,0,0.0
+NP0111406,Thulung Dudhkoshi,Rural Municipality,NP0111,144.39,211.9,0.0,1.468,0,0,2,0,0,1,0,0,0,0.0
+NP0111407,Sotang,Rural Municipality,NP0111,102.83,28.6,0.0,0.278,1,6,23,0,0,0,0,0,0,0.0
+NP0112301,Halesi Tuwachung,Municipality,NP0112,279.77,471.1,45.1,1.684,0,1,21,0,0,10,0,0,0,0.0
+NP0112302,Diktel Rupakot Majhuwagadhi,Municipality,NP0112,246.09,418.7,46.4,1.701,1,0,4,1,0,21,0,0,0,0.0
+NP0112401,Aiselukharka,Rural Municipality,NP0112,125.18,48.0,0.0,0.383,0,0,0,0,0,0,0,0,0,0.0
+NP0112402,Kepilasgadhi,Rural Municipality,NP0112,191.24,50.6,0.0,0.265,0,0,1,0,0,0,0,0,0,0.0
+NP0112403,Rawa Besi,Rural Municipality,NP0112,97.27,140.6,2.6,1.445,0,0,1,0,0,0,0,0,0,0.0
+NP0112404,Diprung Chuichumma,Rural Municipality,NP0112,136.25,186.5,0.0,1.369,0,0,0,0,0,0,0,0,0,0.0
+NP0112405,Sakela,Rural Municipality,NP0112,79.84,95.8,17.6,1.2,0,0,0,0,0,0,0,0,0,0.0
+NP0112406,Khotehang,Rural Municipality,NP0112,163.8,183.0,0.0,1.117,0,0,0,0,0,0,0,0,0,10.15
+NP0112407,Baraha Pokhari,Rural Municipality,NP0112,141.36,140.7,0.0,0.995,0,0,0,0,0,0,0,0,0,0.0
+NP0112408,Jante Dhunga,Rural Municipality,NP0112,128.38,144.0,0.0,1.122,0,0,0,0,0,0,0,0,0,0.0
+NP0113301,Siddhicharan,Municipality,NP0113,167.66,381.2,32.4,2.274,1,0,52,0,0,32,4,0,0,0.0
+NP0113401,Khiji Demba,Rural Municipality,NP0113,179.57,94.3,0.0,0.525,1,0,41,0,0,0,0,0,0,0.0
+NP0113402,Likhu,Rural Municipality,NP0113,87.94,132.8,0.0,1.51,0,0,31,0,0,0,0,0,0,0.0
+NP0113403,Molung,Rural Municipality,NP0113,112.36,171.4,0.0,1.525,0,0,40,0,0,0,0,0,0,0.0
+NP0113404,Champadevi,Rural Municipality,NP0113,126.78,133.5,0.0,1.053,0,0,42,0,0,0,0,0,0,0.0
+NP0113405,Sunkoshi,Rural Municipality,NP0113,143.58,154.9,0.0,1.079,0,4,44,0,0,0,0,0,0,0.0
+NP0113406,Chishankhu Gadhi,Rural Municipality,NP0113,111.77,235.1,0.0,2.103,0,0,46,0,0,1,0,0,0,0.0
+NP0113407,Manebhanjyang,Rural Municipality,NP0113,146.42,243.5,38.0,1.663,0,0,43,0,0,6,0,2,0,0.0
+NP0114301,Katari,Municipality,NP0114,424.39,490.3,89.0,1.155,0,0,0,0,0,17,1,1,0,0.0
+NP0114302,Triyuga,Municipality,NP0114,546.59,577.8,27.6,1.057,3,0,26,0,1,43,0,1,0,0.0
+NP0114303,Chaudandigadhi,Municipality,NP0114,283.27,475.3,22.0,1.678,1,0,26,2,0,10,0,0,0,0.0
+NP0114304,Belaka,Municipality,NP0114,338.64,366.9,23.5,1.083,2,1,15,0,0,8,0,0,1,0.0
+NP0114401,Tapli,Rural Municipality,NP0114,118.95,213.4,0.0,1.794,0,0,0,0,0,0,0,0,0,0.0
+NP0114402,Limchunbung,Rural Municipality,NP0114,106.64,80.3,0.0,0.753,0,0,0,0,0,0,0,0,0,0.0
+NP0114403,Udayapurgadhi,Rural Municipality,NP0114,269.15,325.5,18.0,1.209,0,0,3,0,0,4,0,0,0,0.0
+NP0114404,Rautamai,Rural Municipality,NP0114,203.77,202.8,0.4,0.995,0,0,0,0,0,4,0,0,0,0.0
+NP0114595,Koshi Tappu (protected area),Protected Area,NP0114,5.37,1.6,0.0,0.298,0,0,0,0,0,0,0,0,0,0.0
+NP0215301,Surunga,Municipality,NP0215,106.89,214.5,6.7,2.007,0,0,0,0,0,0,0,0,0,0.0
+NP0215302,Khadak,Municipality,NP0215,96.63,198.5,11.5,2.054,0,0,0,0,0,0,1,0,0,0.0
+NP0215303,Shambhunath,Municipality,NP0215,108.54,161.8,9.3,1.491,0,0,0,0,0,0,0,1,0,0.0
+NP0215304,Saptakoshi,Municipality,NP0215,60.14,66.7,0.0,1.109,0,12,26,1,0,16,0,0,0,0.0
+NP0215305,Kanchanrup,Municipality,NP0215,117.12,219.7,13.0,1.876,2,14,46,2,0,33,0,0,0,0.0
+NP0215306,Bode Barsain,Municipality,NP0215,58.85,154.6,6.8,2.627,0,0,41,0,0,0,0,0,0,0.0
+NP0215307,Dakneshwori,Municipality,NP0215,69.01,202.5,3.4,2.934,0,0,25,0,0,0,0,0,0,0.0
+NP0215308,Rajbiraj,Municipality,NP0215,55.18,176.2,11.7,3.193,13,17,102,3,0,53,0,4,0,0.0
+NP0215309,Hanumannagar Kankalini,Municipality,NP0215,117.97,197.3,18.2,1.672,2,10,35,0,0,10,0,1,1,0.0
+NP0215401,Rupani,Rural Municipality,NP0215,55.99,107.7,10.8,1.924,1,5,21,0,0,1,0,0,0,0.0
+NP0215402,Agnisair Krishna Sabaran,Rural Municipality,NP0215,102.9,125.6,9.3,1.221,0,1,2,0,0,1,0,1,0,0.0
+NP0215403,Tirahut,Rural Municipality,NP0215,37.75,96.2,0.9,2.548,0,0,10,0,0,0,0,0,0,0.0
+NP0215404,Balan-Bihul,Rural Municipality,NP0215,33.0,85.8,3.6,2.6,0,0,23,0,0,0,0,0,0,0.0
+NP0215405,Mahadewa,Rural Municipality,NP0215,34.91,103.9,0.0,2.976,0,0,22,0,0,0,0,0,0,0.0
+NP0215406,Rajgadh,Rural Municipality,NP0215,47.85,117.0,2.0,2.445,0,1,26,0,0,0,0,0,0,0.0
+NP0215407,Bishnupur,Rural Municipality,NP0215,36.56,98.2,2.7,2.686,0,5,21,1,0,0,0,0,0,0.0
+NP0215408,Chhinnamasta,Rural Municipality,NP0215,38.65,123.0,0.0,3.182,0,0,28,0,0,0,0,0,0,0.0
+NP0215409,Tilathi Koiladi,Rural Municipality,NP0215,32.86,85.1,4.3,2.59,3,9,26,0,0,1,0,0,0,0.0
+NP0215595,Koshi Tappu (protected area),Protected Area,NP0215,70.55,6.1,0.0,0.086,0,0,0,0,0,0,0,0,0,0.0
+NP0216301,Karjanha,Municipality,NP0216,76.77,170.0,10.1,2.214,0,4,37,0,0,2,0,1,0,0.0
+NP0216302,Mirchaiya,Municipality,NP0216,91.88,219.0,13.6,2.384,1,11,44,2,0,4,0,4,0,0.0
+NP0216303,Golbazar,Municipality,NP0216,111.81,258.0,6.8,2.307,2,14,43,2,0,1,0,1,0,0.0
+NP0216304,Dhangadhimai,Municipality,NP0216,159.31,307.2,10.1,1.928,3,12,49,0,0,0,0,4,0,0.0
+NP0216305,Lahan,Municipality,NP0216,166.96,397.6,14.0,2.381,4,19,123,0,1,10,0,1,0,0.0
+NP0216306,Kalyanpur,Municipality,NP0216,76.74,248.9,0.0,3.243,2,10,44,0,0,9,0,0,0,0.0
+NP0216307,Sukhipur,Municipality,NP0216,54.71,166.2,0.0,3.038,0,0,1,0,0,0,0,0,0,0.0
+NP0216308,Siraha,Municipality,NP0216,94.11,293.8,22.3,3.122,5,26,111,0,0,36,2,1,5,0.0
+NP0216401,Naraha,Rural Municipality,NP0216,29.25,97.6,8.9,3.337,0,0,24,0,0,0,0,0,0,0.0
+NP0216402,Bishnupur,Rural Municipality,NP0216,26.32,81.6,4.4,3.1,0,4,24,0,0,0,0,0,0,0.0
+NP0216403,Arnama,Rural Municipality,NP0216,37.72,96.9,1.1,2.569,1,3,15,0,0,0,0,0,0,0.0
+NP0216404,Aurahi,Rural Municipality,NP0216,35.83,92.7,5.9,2.587,1,0,0,0,0,0,0,0,0,0.0
+NP0216405,Bariyarpatti,Rural Municipality,NP0216,37.67,120.7,7.2,3.204,1,0,1,0,0,0,0,0,0,0.0
+NP0216406,Laxmipur Patari,Rural Municipality,NP0216,42.28,114.7,0.0,2.713,0,0,26,0,0,0,0,0,0,0.0
+NP0216407,Nawarajpur,Rural Municipality,NP0216,32.14,96.7,5.6,3.009,0,0,2,0,0,0,0,0,0,0.0
+NP0216408,Sakhuwa Nankarkatti,Rural Municipality,NP0216,32.8,89.1,5.1,2.716,0,0,29,0,0,0,0,0,0,0.0
+NP0216409,Bhagawanpur,Rural Municipality,NP0216,32.99,95.2,12.7,2.886,0,0,0,0,0,0,0,0,0,0.0
+NP0217201,Janakpurdham,Sub-Metropolitan City,NP0217,91.91,467.5,31.2,5.086,34,32,202,1,1,45,5,7,0,0.0
+NP0217301,Mithila,Municipality,NP0217,187.79,272.6,31.6,1.452,2,0,49,0,0,0,0,3,1,0.0
+NP0217302,Ganeshman Charnath,Municipality,NP0217,244.1,219.7,7.8,0.9,0,0,35,0,0,0,1,1,0,0.0
+NP0217303,Chhireshwornath,Municipality,NP0217,50.81,192.7,12.9,3.793,2,1,49,0,0,0,0,1,0,0.0
+NP0217304,Dhanushadham,Municipality,NP0217,91.57,186.8,6.0,2.04,1,1,4,1,0,0,0,1,0,0.0
+NP0217305,Mithila Bihari,Municipality,NP0217,37.57,113.7,0.0,3.026,1,10,29,0,0,22,0,2,0,0.0
+NP0217306,Sabaila,Municipality,NP0217,64.42,191.4,0.0,2.971,1,11,34,0,0,0,0,2,0,0.0
+NP0217307,Hansapur,Municipality,NP0217,48.67,99.6,0.0,2.046,2,2,47,0,0,0,0,0,0,0.0
+NP0217308,Shahidnagar,Municipality,NP0217,57.32,168.3,0.5,2.936,0,0,1,0,0,0,0,0,0,0.0
+NP0217309,Nagarain,Municipality,NP0217,38.97,114.1,7.4,2.928,0,0,1,0,0,0,0,0,0,0.0
+NP0217310,Bideha,Municipality,NP0217,45.47,109.2,7.1,2.402,0,0,2,0,0,0,0,0,0,0.0
+NP0217311,Kamala,Municipality,NP0217,65.79,153.7,8.8,2.336,1,21,30,0,0,2,0,0,0,0.0
+NP0217401,Bateshwor,Rural Municipality,NP0217,31.63,88.6,0.0,2.801,0,0,0,0,0,0,0,0,0,0.0
+NP0217402,Laxminiya,Rural Municipality,NP0217,30.63,121.2,11.7,3.957,0,0,1,0,0,0,0,4,0,0.0
+NP0217403,Aurahi,Rural Municipality,NP0217,25.54,57.5,5.5,2.251,0,0,25,0,0,0,0,0,0,0.0
+NP0217404,Dhanauji,Rural Municipality,NP0217,22.11,50.4,0.0,2.28,0,0,19,0,0,0,0,0,0,0.0
+NP0217405,Mukhiyapatti Musaharmiya,Rural Municipality,NP0217,26.82,92.3,0.0,3.441,0,6,12,0,0,0,0,0,0,0.0
+NP0217406,Janak Nandini,Rural Municipality,NP0217,27.59,119.3,0.0,4.324,0,0,1,0,0,0,0,0,0,0.0
+NP0218301,Bardibas,Municipality,NP0218,315.37,462.1,27.9,1.465,8,15,69,1,0,58,16,1,1,0.0
+NP0218302,Gaushala,Municipality,NP0218,144.65,392.3,2.0,2.712,1,1,0,0,0,0,0,0,0,0.0
+NP0218303,Aurahi,Municipality,NP0218,35.73,111.4,0.0,3.118,0,0,5,0,0,0,0,0,0,0.0
+NP0218304,Bhangaha,Municipality,NP0218,77.16,195.0,0.0,2.527,0,1,30,0,0,1,0,1,0,0.0
+NP0218305,Ram Gopalpur,Municipality,NP0218,39.51,103.8,0.4,2.627,1,0,1,0,0,0,0,0,0,0.0
+NP0218306,Manara Shisawa,Municipality,NP0218,49.7,141.4,7.6,2.845,0,10,47,0,0,0,0,0,0,0.0
+NP0218307,Balawa,Municipality,NP0218,44.05,157.7,0.0,3.58,0,8,43,0,0,0,0,0,4,0.0
+NP0218308,Loharpatti,Municipality,NP0218,50.03,208.8,0.0,4.173,1,10,46,0,0,4,0,1,9,0.0
+NP0218309,Jaleshwor,Municipality,NP0218,44.23,214.1,20.4,4.841,3,13,55,1,0,20,0,0,0,0.0
+NP0218310,Matihani,Municipality,NP0218,29.0,94.3,0.5,3.252,0,12,32,0,0,0,0,0,2,0.0
+NP0218401,Sonama,Rural Municipality,NP0218,57.74,153.1,6.1,2.652,0,0,2,0,0,0,0,0,0,0.0
+NP0218402,Samsi,Rural Municipality,NP0218,21.56,84.8,5.8,3.933,0,1,17,0,0,0,0,0,0,0.0
+NP0218403,Ekadara,Rural Municipality,NP0218,23.98,71.4,5.6,2.977,0,7,29,0,0,0,0,0,0,0.0
+NP0218404,Mahottari,Rural Municipality,NP0218,28.06,77.0,1.5,2.744,0,8,24,0,0,0,0,0,0,0.0
+NP0218405,Pipara,Rural Municipality,NP0218,39.95,129.7,5.1,3.247,1,3,19,0,0,0,0,0,0,0.0
+NP0219301,Bagmati,Municipality,NP0219,101.15,394.6,5.2,3.901,0,1,2,0,0,0,0,1,0,0.0
+NP0219302,Hariwan,Municipality,NP0219,95.36,339.0,7.3,3.555,1,0,1,0,0,3,1,0,1,0.0
+NP0219303,Lalbandi,Municipality,NP0219,238.38,517.5,13.6,2.171,6,26,76,0,0,0,0,1,0,0.0
+NP0219304,Barahathawa,Municipality,NP0219,107.02,422.2,0.0,3.945,5,11,26,0,0,0,0,0,0,0.0
+NP0219305,Haripur,Municipality,NP0219,66.84,193.5,8.7,2.895,0,13,31,0,0,1,0,0,0,0.0
+NP0219306,Ishworpur,Municipality,NP0219,163.75,478.0,7.4,2.919,0,0,50,0,0,0,0,0,0,0.0
+NP0219307,Kabilashi,Municipality,NP0219,48.09,204.8,7.8,4.259,3,14,23,0,0,2,0,0,0,0.0
+NP0219308,Godaita,Municipality,NP0219,48.61,233.2,0.0,4.797,0,0,24,0,0,1,0,0,0,0.0
+NP0219309,Malangawa,Municipality,NP0219,30.43,192.8,11.4,6.336,2,0,17,0,0,0,0,0,0,0.0
+NP0219310,Haripurwa,Municipality,NP0219,30.49,111.1,0.0,3.644,0,0,23,0,0,0,0,0,0,0.0
+NP0219311,Balara,Municipality,NP0219,48.54,211.1,0.0,4.349,0,0,32,1,0,1,0,0,0,0.0
+NP0219401,Basbariya,Rural Municipality,NP0219,29.41,111.5,0.0,3.791,0,0,0,0,0,0,0,0,0,0.0
+NP0219402,Chandranagar,Rural Municipality,NP0219,47.48,141.4,0.0,2.978,1,0,36,0,0,0,0,1,0,0.0
+NP0219403,Dhanakaul,Rural Municipality,NP0219,45.93,185.1,0.0,4.03,0,0,18,0,0,0,0,0,0,0.0
+NP0219404,Chakraghatta,Rural Municipality,NP0219,25.15,113.1,0.0,4.497,0,11,21,0,0,0,0,0,0,0.0
+NP0219405,Ramnagar,Rural Municipality,NP0219,26.43,120.6,0.0,4.563,0,0,20,0,0,0,0,0,0,0.0
+NP0219406,Kaudena,Rural Municipality,NP0219,25.32,127.8,0.0,5.047,0,15,20,0,0,0,0,0,1,0.0
+NP0219407,Brahmapuri,Rural Municipality,NP0219,33.88,98.4,4.6,2.904,0,0,20,0,0,0,0,0,0,0.0
+NP0219408,Bishnu,Rural Municipality,NP0219,28.08,114.8,0.0,4.088,0,0,3,0,0,0,0,0,0,0.0
+NP0219409,Parsa,Rural Municipality,NP0219,23.11,80.5,7.2,3.483,0,0,22,0,0,0,0,0,0,0.0
+NP0232301,Gujara,Municipality,NP0232,150.31,273.2,5.8,1.818,0,0,1,0,0,0,0,0,0,0.0
+NP0232302,Chandrapur,Municipality,NP0232,249.9,423.8,20.6,1.696,0,0,5,0,0,55,11,0,0,0.0
+NP0232303,Phatuwa Bijayapur,Municipality,NP0232,65.24,212.3,0.0,3.254,1,9,29,0,0,0,0,0,0,0.0
+NP0232304,Katahariya,Municipality,NP0232,40.69,182.2,0.0,4.478,0,10,30,0,0,0,0,0,0,0.0
+NP0232305,Brindaban,Municipality,NP0232,95.38,201.6,0.2,2.114,0,0,0,0,0,0,0,0,0,0.0
+NP0232306,Maulapur,Municipality,NP0232,34.75,144.5,0.0,4.158,0,0,21,0,0,1,0,0,0,0.0
+NP0232307,Dewahi Gonahi,Municipality,NP0232,33.98,131.7,0.0,3.876,0,0,5,0,0,0,0,0,0,0.0
+NP0232308,Garuda,Municipality,NP0232,44.45,190.3,0.0,4.281,9,15,32,0,0,0,0,0,0,0.0
+NP0232309,Gadhimai,Municipality,NP0232,49.43,193.6,0.0,3.917,0,0,2,0,0,0,0,0,0,0.0
+NP0232310,Boudhimai,Municipality,NP0232,35.34,155.7,0.0,4.406,0,1,1,1,0,1,0,0,2,0.0
+NP0232311,Madhav Narayan,Municipality,NP0232,48.52,190.0,0.0,3.916,0,0,1,0,0,0,0,0,0,0.0
+NP0232312,Paroha,Municipality,NP0232,37.45,156.9,0.0,4.19,0,10,12,0,0,0,0,0,0,0.0
+NP0232313,Ishanath,Municipality,NP0232,35.16,138.9,0.0,3.951,0,7,41,0,0,4,0,0,0,0.0
+NP0232314,Rajpur,Municipality,NP0232,31.41,145.1,0.0,4.62,1,2,24,0,0,0,0,0,3,0.0
+NP0232315,Gaur,Municipality,NP0232,21.53,125.6,0.0,5.834,7,12,39,0,0,6,0,0,0,0.0
+NP0232316,Rajdevi,Municipality,NP0232,28.2,122.3,0.0,4.337,0,6,23,0,0,1,0,0,4,0.0
+NP0232401,Yamunamai,Rural Municipality,NP0232,16.7,86.4,0.0,5.174,2,7,16,0,0,0,0,0,0,0.0
+NP0232402,Durga Bhagawati,Rural Municipality,NP0232,19.79,83.7,0.0,4.229,0,0,19,0,0,0,0,0,0,0.0
+NP0233201,Jitpur Simara,Sub-Metropolitan City,NP0233,311.12,613.9,51.5,1.973,1,24,109,0,0,41,0,1,2,0.0
+NP0233202,Kalaiya,Sub-Metropolitan City,NP0233,109.98,472.1,0.0,4.293,8,52,144,0,0,35,0,0,0,0.0
+NP0233301,Nijagadh,Municipality,NP0233,289.4,351.5,17.4,1.215,0,3,17,1,0,45,10,1,0,0.0
+NP0233302,Kolhabi,Municipality,NP0233,157.38,322.7,0.3,2.05,0,12,4,0,0,0,0,0,4,0.0
+NP0233303,Mahagadhimai,Municipality,NP0233,55.31,214.3,0.0,3.875,0,1,59,0,0,0,0,1,0,0.0
+NP0233304,Pacharauta,Municipality,NP0233,44.01,177.7,0.0,4.038,0,0,2,0,0,0,0,0,0,0.0
+NP0233305,Simroungadh,Municipality,NP0233,41.44,176.6,0.0,4.262,0,0,48,0,0,1,0,0,0,0.0
+NP0233401,Parawanipur,Rural Municipality,NP0233,15.48,67.5,5.0,4.36,1,0,0,0,0,0,0,1,0,0.0
+NP0233402,Prasauni,Rural Municipality,NP0233,20.24,92.7,0.0,4.58,0,6,18,0,0,0,0,0,0,0.0
+NP0233403,Karaiyamai,Rural Municipality,NP0233,47.68,141.0,0.0,2.957,0,0,4,0,0,0,0,0,1,0.0
+NP0233404,Bishrampur,Rural Municipality,NP0233,19.81,92.6,0.0,4.674,0,5,19,0,0,0,0,0,0,0.0
+NP0233405,Pheta,Rural Municipality,NP0233,23.65,111.0,0.0,4.693,0,6,25,0,0,0,0,0,0,0.0
+NP0233406,Baragadhi,Rural Municipality,NP0233,39.29,101.4,0.0,2.581,0,6,22,0,0,0,0,0,0,0.0
+NP0233407,Devtal,Rural Municipality,NP0233,23.31,102.7,0.0,4.406,0,0,3,0,0,0,0,0,0,0.0
+NP0233408,Subarna,Rural Municipality,NP0233,36.83,138.5,0.0,3.761,1,6,16,0,0,0,0,0,0,0.0
+NP0233409,Aadarsha Kotwal,Rural Municipality,NP0233,36.24,128.2,0.0,3.538,1,6,32,0,0,0,0,0,0,0.0
+NP0233595,Parsa (protected area),Protected Area,NP0233,1.33,0.2,0.0,0.15,0,0,0,0,0,0,0,0,0,0.0
+NP0234101,Birgunj,Metropolitan City,NP0234,132.08,666.5,52.3,5.046,34,29,243,6,0,10,2,2,0,0.0
+NP0234301,Pokhariya,Municipality,NP0234,32.48,128.9,0.0,3.969,2,10,34,0,0,0,0,0,0,0.0
+NP0234302,Bahudarmai,Municipality,NP0234,31.55,123.9,0.0,3.927,0,10,30,0,0,13,0,0,0,0.0
+NP0234303,Parsagadhi,Municipality,NP0234,99.69,151.2,0.0,1.517,0,14,38,1,0,0,0,0,0,0.0
+NP0234401,Thori,Rural Municipality,NP0234,128.71,195.2,0.0,1.517,0,9,21,0,0,0,0,0,0,0.0
+NP0234402,Jirabhawani,Rural Municipality,NP0234,55.39,98.6,0.0,1.78,0,0,1,0,0,0,0,0,0,0.0
+NP0234403,Paterwa Sugauli,Rural Municipality,NP0234,64.3,114.0,0.0,1.773,0,1,1,0,0,0,0,0,0,0.0
+NP0234404,Sakhuwa Prasauni,Rural Municipality,NP0234,74.27,146.8,0.0,1.977,0,0,4,0,0,0,0,0,0,0.0
+NP0234405,Jagarnathpur,Rural Municipality,NP0234,45.29,114.6,0.0,2.53,0,8,33,0,0,0,0,0,0,0.0
+NP0234406,Dhobini,Rural Municipality,NP0234,24.41,65.6,0.0,2.687,0,5,20,0,0,0,0,0,0,0.0
+NP0234407,Chhipaharmai,Rural Municipality,NP0234,24.9,103.2,0.0,4.145,0,1,0,0,0,0,0,0,0,0.0
+NP0234408,Kalikamai,Rural Municipality,NP0234,24.34,65.3,0.0,2.683,0,0,0,0,0,0,0,0,0,0.0
+NP0234409,Pakaha Mainpur,Rural Municipality,NP0234,21.26,82.5,0.0,3.881,0,0,0,0,0,0,1,0,0,0.0
+NP0234410,Bindabasini,Rural Municipality,NP0234,26.04,90.3,0.0,3.468,2,5,17,0,0,0,0,0,0,0.0
+NP0234595,Parsa (protected area),Protected Area,NP0234,475.25,14.1,0.0,0.03,0,0,0,0,0,0,0,0,0,0.0
+NP0234597,Chitawan (protected area),Protected Area,NP0234,146.59,7.2,0.0,0.049,0,0,0,0,0,0,0,0,0,0.0
+NP0320301,Kamalamai,Municipality,NP0320,482.22,610.8,75.7,1.267,1,3,114,4,0,58,15,5,11,0.0
+NP0320302,Dudhouli,Municipality,NP0320,389.98,491.9,61.8,1.261,1,0,12,0,0,1,0,1,0,0.0
+NP0320401,Hariharpurgaghi,Rural Municipality,NP0320,343.78,317.4,28.1,0.923,0,0,43,0,0,0,0,0,0,0.0
+NP0320402,Marin,Rural Municipality,NP0320,297.14,271.2,23.4,0.913,1,0,11,1,0,1,0,0,0,0.0
+NP0320403,Ghyanglekha,Rural Municipality,NP0320,166.67,220.8,0.0,1.325,0,0,36,0,0,0,0,0,0,0.0
+NP0320404,Sunkoshi,Rural Municipality,NP0320,154.58,302.4,35.2,1.956,0,0,57,2,0,0,0,1,0,0.0
+NP0320405,Golanjor,Rural Municipality,NP0320,183.97,291.4,49.7,1.584,0,0,62,1,0,1,0,1,0,0.0
+NP0320406,Tinpatan,Rural Municipality,NP0320,280.0,355.7,0.0,1.27,1,0,84,3,0,0,0,0,0,0.0
+NP0320407,Phikkal,Rural Municipality,NP0320,185.88,138.1,28.8,0.743,0,0,50,1,0,0,0,1,0,0.0
+NP0321301,Manthali,Municipality,NP0321,211.6,525.6,0.0,2.484,3,0,86,0,0,2,0,0,0,60.0
+NP0321302,Ramechhap,Municipality,NP0321,202.26,381.1,0.0,1.884,2,3,58,0,0,0,0,0,0,35.1
+NP0321401,Sunapati,Rural Municipality,NP0321,85.04,294.7,0.0,3.465,0,0,44,0,0,2,0,0,0,0.0
+NP0321402,Doramba,Rural Municipality,NP0321,140.77,302.3,0.0,2.147,1,1,54,0,0,1,0,0,0,0.0
+NP0321403,Gokulganga,Rural Municipality,NP0321,198.19,275.6,0.0,1.391,0,0,39,1,0,0,0,0,0,12.0
+NP0321404,Umakunda,Rural Municipality,NP0321,451.44,307.0,0.0,0.68,0,0,40,0,0,0,0,0,0,107.4
+NP0321405,Khandadevi,Rural Municipality,NP0321,150.36,436.4,0.0,2.902,0,1,76,0,0,0,0,0,0,0.0
+NP0321406,Likhu Tamakoshi,Rural Municipality,NP0321,124.39,199.3,0.0,1.602,1,0,41,1,0,2,0,1,0,0.0
+NP0322301,Bhimeshwor,Municipality,NP0322,132.41,359.2,43.0,2.713,8,16,55,1,0,35,2,0,0,0.0
+NP0322302,Jiri,Municipality,NP0322,211.05,290.5,0.0,1.376,1,0,32,1,0,26,1,0,1,0.0
+NP0322401,Bigu,Rural Municipality,NP0322,612.65,210.2,0.0,0.343,1,0,39,0,0,0,1,0,0,456.0
+NP0322402,Gaurishankar,Rural Municipality,NP0322,680.65,160.3,0.0,0.236,0,0,51,0,0,0,0,0,0,0.0
+NP0322403,Kalinchowk,Rural Municipality,NP0322,132.38,170.7,0.0,1.289,1,2,56,0,0,0,0,0,0,0.0
+NP0322404,Baiteshwor,Rural Municipality,NP0322,80.43,203.2,0.2,2.526,1,0,32,0,0,0,0,0,0,0.0
+NP0322405,Shailung,Rural Municipality,NP0322,128.56,258.0,0.0,2.007,0,1,48,0,0,0,0,0,0,3.52
+NP0322406,Melung,Rural Municipality,NP0322,86.45,132.5,0.0,1.533,0,1,47,0,0,0,0,0,0,0.0
+NP0322407,Tamakoshi,Rural Municipality,NP0322,82.09,149.3,0.0,1.819,0,1,42,0,0,0,0,0,0,0.0
+NP0323301,Melamchi,Municipality,NP0323,160.57,654.0,0.0,4.073,1,10,57,0,0,22,1,0,0,0.0
+NP0323302,Choutara Sangachowkgadhi,Municipality,NP0323,165.17,567.6,36.6,3.436,2,20,78,0,0,31,0,0,0,0.0
+NP0323303,Bahrabise,Municipality,NP0323,134.72,268.5,15.3,1.993,2,0,50,2,0,3,4,0,0,2.6
+NP0323401,Helambu,Rural Municipality,NP0323,287.52,270.8,0.0,0.942,0,1,35,0,0,0,0,0,1,0.0
+NP0323402,Panchpokhari Thangpal,Rural Municipality,NP0323,436.25,224.1,0.0,0.514,2,0,35,0,0,0,0,0,0,0.0
+NP0323403,Jugal,Rural Municipality,NP0323,596.21,168.0,0.0,0.282,1,0,39,0,0,0,0,0,0,0.0
+NP0323404,Bhotekoshi,Rural Municipality,NP0323,278.13,217.7,27.4,0.783,0,0,27,0,0,2,0,1,1,48.0
+NP0323405,Indrawoti,Rural Municipality,NP0323,105.07,305.6,0.0,2.909,0,0,50,0,0,0,0,0,1,0.0
+NP0323406,Balephi,Rural Municipality,NP0323,61.59,168.3,11.3,2.733,0,0,34,0,0,0,0,0,0,0.0
+NP0323407,Sunkoshi,Rural Municipality,NP0323,72.81,202.7,14.5,2.784,1,0,39,0,0,0,0,0,0,10.05
+NP0323408,Tripurasundari,Rural Municipality,NP0323,94.22,138.6,0.0,1.471,2,1,32,0,0,0,0,0,0,0.0
+NP0323409,Lisankhu Pakhar,Rural Municipality,NP0323,98.56,196.4,14.1,1.993,0,0,36,0,0,2,0,2,2,0.0
+NP0324301,Mandan Deupur,Municipality,NP0324,88.58,376.5,0.0,4.25,2,1,48,0,0,2,1,0,1,0.0
+NP0324302,Banepa,Municipality,NP0324,54.58,308.2,12.8,5.647,19,17,99,7,0,137,5,14,2,0.0
+NP0324303,Dhulikhel,Municipality,NP0324,54.6,314.0,24.1,5.751,2,1,55,5,4,7,7,5,0,0.0
+NP0324304,Panchkhal,Municipality,NP0324,102.88,441.7,19.7,4.293,3,1,37,2,0,8,0,2,0,0.0
+NP0324305,Panauti,Municipality,NP0324,118.13,410.9,6.0,3.478,5,9,91,5,0,22,3,3,0,2.4
+NP0324306,Namobuddha,Municipality,NP0324,102.32,498.0,27.5,4.867,1,12,62,3,0,23,0,1,0,0.0
+NP0324401,Bhumlu,Rural Municipality,NP0324,91.45,269.6,6.2,2.948,2,1,50,0,0,2,0,0,0,0.0
+NP0324402,Chauri Deurali,Rural Municipality,NP0324,97.8,298.0,0.0,3.047,2,0,59,1,0,0,0,0,1,0.0
+NP0324403,Bethanchowk,Rural Municipality,NP0324,100.97,179.4,0.0,1.777,0,1,30,1,0,1,0,0,0,0.0
+NP0324404,Roshi,Rural Municipality,NP0324,176.19,321.7,21.9,1.826,0,1,70,0,0,0,0,0,0,0.0
+NP0324405,Temal,Rural Municipality,NP0324,88.8,243.6,0.0,2.743,0,0,46,0,0,0,0,0,1,0.0
+NP0324406,Khanikhola,Rural Municipality,NP0324,131.61,45.4,0.0,0.345,0,0,37,0,0,0,0,0,0,0.0
+NP0324407,Mahabharat,Rural Municipality,NP0324,185.92,124.7,0.0,0.671,0,0,50,0,0,0,0,0,0,0.0
+NP0325101,Lalitpur,Metropolitan City,NP0325,36.11,545.0,43.8,15.093,44,59,290,90,3,171,77,17,0,0.0
+NP0325301,Godawari,Municipality,NP0325,96.1,438.4,15.1,4.562,7,15,110,1,0,22,2,4,1,0.0
+NP0325302,Mahalaxmi,Municipality,NP0325,26.5,261.1,0.0,9.853,0,18,61,3,0,18,4,1,1,0.0
+NP0325401,Bagmati,Rural Municipality,NP0325,111.47,155.0,20.4,1.391,0,0,6,0,0,0,0,0,0,0.0
+NP0325402,Konjyosom,Rural Municipality,NP0325,44.15,109.0,0.0,2.469,1,1,4,0,0,0,0,0,0,0.0
+NP0325403,Mahankal,Rural Municipality,NP0325,82.42,111.4,0.0,1.352,1,0,2,0,0,0,0,0,0,0.0
+NP0326301,Madhyapur Thimi,Municipality,NP0326,11.11,220.0,17.8,19.802,13,44,123,21,0,100,23,13,0,0.0
+NP0326302,Changunarayan,Municipality,NP0326,62.96,425.7,6.1,6.761,2,7,62,7,0,1,3,0,0,0.0
+NP0326303,Bhaktapur,Municipality,NP0326,6.55,122.7,13.4,18.733,1,7,7,4,0,24,6,2,0,0.0
+NP0326304,Suryabinayak,Municipality,NP0326,42.45,371.2,7.1,8.744,3,11,87,6,0,15,2,2,0,0.0
+NP0327101,Kathmandu,Metropolitan City,NP0327,49.44,1006.8,72.7,20.364,134,245,803,304,6,679,347,52,7,0.0
+NP0327301,Tarakeshwor,Municipality,NP0327,34.94,268.9,10.7,7.696,1,12,75,3,0,10,1,1,0,0.0
+NP0327302,Tokha,Municipality,NP0327,17.11,213.7,2.6,12.49,18,47,111,18,0,113,32,7,0,0.0
+NP0327303,Budhanilkhantha,Municipality,NP0327,34.79,337.6,0.0,9.704,9,15,130,8,0,28,17,5,0,0.0
+NP0327304,Gokarneshwor,Municipality,NP0327,58.47,254.2,2.9,4.348,9,10,97,7,0,10,2,6,0,0.0
+NP0327305,Nagarjun,Municipality,NP0327,29.84,274.5,3.2,9.199,2,9,75,5,0,14,6,6,0,0.0
+NP0327306,Kageshwori Manahara,Municipality,NP0327,27.37,285.1,6.4,10.417,8,11,56,1,0,13,6,3,0,0.0
+NP0327307,Shankharapur,Municipality,NP0327,60.2,228.6,2.1,3.797,1,6,27,2,0,8,9,1,1,0.0
+NP0327308,Chandragiri,Municipality,NP0327,43.91,431.9,23.4,9.836,5,11,53,1,0,11,7,14,1,0.0
+NP0327309,Kirtipur,Municipality,NP0327,14.76,155.1,0.0,10.508,11,38,67,7,7,30,16,2,0,0.0
+NP0327310,Dakshinkali,Municipality,NP0327,42.67,169.3,0.0,3.968,0,4,19,1,0,1,0,1,0,0.0
+NP0328301,Bidur,Municipality,NP0328,130.0,479.3,24.5,3.687,3,1,69,2,0,77,1,5,0,24.0
+NP0328302,Belkotgadhi,Municipality,NP0328,155.58,554.1,35.2,3.562,1,1,52,0,0,0,0,0,0,0.0
+NP0328401,Myagang,Rural Municipality,NP0328,97.83,181.5,0.0,1.855,0,1,23,0,0,0,0,0,0,0.0
+NP0328402,Kispang,Rural Municipality,NP0328,82.57,153.2,0.0,1.855,1,0,22,1,0,0,0,0,1,0.0
+NP0328403,Tarakeshwor,Rural Municipality,NP0328,72.62,187.4,0.0,2.581,0,0,37,0,0,0,0,0,2,0.0
+NP0328404,Suryagadhi,Rural Municipality,NP0328,49.09,123.1,0.0,2.508,0,0,28,0,0,0,0,0,0,0.0
+NP0328405,Tadi,Rural Municipality,NP0328,69.78,113.4,0.0,1.625,0,0,29,0,0,0,0,0,0,0.0
+NP0328406,Likhu,Rural Municipality,NP0328,47.88,141.2,12.4,2.949,1,0,24,1,0,1,0,0,0,0.0
+NP0328407,Panchakanya,Rural Municipality,NP0328,53.46,187.0,2.5,3.498,0,0,28,0,0,1,0,0,0,0.0
+NP0328408,Dupcheshwor,Rural Municipality,NP0328,131.58,239.5,0.0,1.82,4,1,56,1,0,5,0,0,0,0.0
+NP0328409,Kakani,Rural Municipality,NP0328,87.95,441.2,25.1,5.016,0,2,46,0,0,1,0,0,0,0.0
+NP0328410,Shivapuri,Rural Municipality,NP0328,101.48,334.4,15.5,3.295,0,4,56,0,0,0,0,0,1,0.0
+NP0328596,Shivapuri (protected area),Protected Area,NP0328,24.64,32.5,0.0,1.319,0,0,0,0,0,0,0,0,0,0.0
+NP0328597,Langtang (protected area),Protected Area,NP0328,88.52,0.0,0.0,0.0,0,0,2,0,0,0,0,0,0,0.0
+NP0329401,Aamachhodingmo,Rural Municipality,NP0329,246.59,132.4,0.0,0.537,0,0,15,0,0,0,0,0,0,22.0
+NP0329402,Gosaikunda,Rural Municipality,NP0329,976.96,131.0,29.2,0.134,4,1,16,0,0,1,1,0,0,0.0
+NP0329403,Uttargaya,Rural Municipality,NP0329,118.44,101.3,7.5,0.855,0,0,19,0,0,0,0,0,0,60.0
+NP0329404,Kalika,Rural Municipality,NP0329,42.5,91.6,22.6,2.155,3,0,20,1,0,2,0,1,0,0.0
+NP0329405,Naukunda,Rural Municipality,NP0329,116.33,103.8,0.0,0.892,0,0,26,0,0,0,0,0,0,0.0
+NP0330301,Nilkhantha,Municipality,NP0330,199.91,545.1,0.0,2.727,5,4,100,3,0,28,8,1,2,0.0
+NP0330302,Dhunibenshi,Municipality,NP0330,98.63,377.0,18.9,3.822,1,0,41,1,0,4,0,4,2,0.0
+NP0330401,Rubi Valley,Rural Municipality,NP0330,424.48,33.9,0.0,0.08,1,0,18,0,0,0,0,0,0,0.0
+NP0330402,Ganga Jamuna,Rural Municipality,NP0330,143.64,99.9,0.0,0.695,2,0,53,0,0,0,0,0,0,0.0
+NP0330403,Khaniyabas,Rural Municipality,NP0330,105.19,65.2,0.0,0.62,0,0,25,0,0,0,0,0,0,0.0
+NP0330404,Tripurasundari,Rural Municipality,NP0330,84.36,171.6,0.0,2.034,0,0,38,1,0,0,0,0,0,0.0
+NP0330405,Netrawati Dabjong,Rural Municipality,NP0330,70.5,119.1,0.0,1.689,4,0,36,0,0,0,0,0,0,0.0
+NP0330406,Jwalamukhi,Rural Municipality,NP0330,112.9,237.6,0.0,2.105,0,0,43,0,0,0,0,0,0,0.0
+NP0330407,Siddhalek,Rural Municipality,NP0330,106.36,297.6,0.0,2.798,0,0,52,0,0,0,0,1,0,0.0
+NP0330408,Benighat Rorang,Rural Municipality,NP0330,206.54,459.0,22.6,2.222,1,1,64,0,0,3,0,4,0,0.0
+NP0330409,Gajuri,Rural Municipality,NP0330,139.31,294.8,14.9,2.116,4,0,48,1,0,8,3,2,0,0.0
+NP0330410,Galchhi,Rural Municipality,NP0330,118.86,368.9,13.7,3.104,1,0,42,0,0,8,1,4,0,0.0
+NP0330411,Thakre,Rural Municipality,NP0330,96.02,311.5,26.1,3.244,1,2,42,0,0,1,0,4,0,0.0
+NP0331201,Hetauda,Sub-Metropolitan City,NP0331,261.58,980.4,61.3,3.748,6,4,104,2,0,91,4,9,0,0.0
+NP0331301,Thaha,Municipality,NP0331,191.11,400.2,37.3,2.094,5,2,63,1,0,6,1,1,0,0.0
+NP0331401,Manahari,Rural Municipality,NP0331,199.53,288.0,24.1,1.443,2,0,42,0,0,3,0,3,0,0.0
+NP0331402,Raksirang,Rural Municipality,NP0331,226.71,131.2,0.0,0.579,1,8,52,0,0,1,0,0,0,0.0
+NP0331403,Kailash,Rural Municipality,NP0331,204.5,141.0,0.0,0.689,1,7,67,0,0,1,0,0,0,0.0
+NP0331404,Bhimphedi,Rural Municipality,NP0331,245.25,271.0,57.1,1.105,0,1,46,0,0,0,1,0,0,0.0
+NP0331405,Indrasarowar,Rural Municipality,NP0331,97.33,225.8,0.0,2.32,0,1,24,0,0,2,0,0,0,106.0
+NP0331406,Makawanpurgadhi,Rural Municipality,NP0331,148.71,252.8,9.4,1.7,1,0,38,0,0,1,0,0,0,0.0
+NP0331407,Bakaiya,Rural Municipality,NP0331,393.69,273.1,36.9,0.694,1,0,59,0,0,0,3,0,0,0.0
+NP0331408,Bagmati,Rural Municipality,NP0331,311.7,208.8,20.4,0.67,1,0,51,0,0,1,0,0,0,0.0
+NP0331595,Parsa (protected area),Protected Area,NP0331,98.17,122.5,0.0,1.248,0,0,3,0,0,0,0,0,0,0.0
+NP0331597,Chitawan (protected area),Protected Area,NP0331,65.17,2.7,0.0,0.041,0,0,0,0,0,0,0,0,0,0.0
+NP0335101,Bharatpur,Metropolitan City,NP0335,433.03,2130.4,50.5,4.92,59,37,157,38,5,236,25,24,0,0.0
+NP0335301,Kalika,Municipality,NP0335,149.1,335.3,0.0,2.249,4,2,45,1,0,13,1,0,0,0.0
+NP0335302,Ratnanagar,Municipality,NP0335,68.69,403.3,7.1,5.871,4,21,77,2,0,56,4,5,0,0.0
+NP0335303,Khairahani,Municipality,NP0335,85.57,385.5,7.1,4.505,3,14,52,1,0,11,0,5,1,0.0
+NP0335304,Rapti,Municipality,NP0335,212.33,429.6,13.5,2.023,0,3,34,0,0,8,0,2,1,0.0
+NP0335305,Madi,Municipality,NP0335,218.28,341.2,0.0,1.563,2,0,6,0,0,1,0,0,1,0.0
+NP0335401,Ichchha Kamana,Rural Municipality,NP0335,166.75,256.6,28.0,1.539,1,0,52,0,0,2,1,6,0,0.0
+NP0335597,Chitawan (protected area),Protected Area,NP0335,906.29,190.0,0.0,0.21,0,0,0,0,0,0,0,0,0,0.0
+NP0436301,Palungtar,Municipality,NP0436,158.64,574.0,0.0,3.618,2,1,59,0,0,0,0,0,1,0.0
+NP0436302,Gorkha,Municipality,NP0436,131.88,501.1,24.1,3.8,6,21,62,3,0,28,7,1,1,27.6
+NP0436401,Chumanubri,Rural Municipality,NP0436,1648.72,22.6,0.0,0.014,1,3,24,0,0,0,0,0,0,0.0
+NP0436402,Ajirkot,Rural Municipality,NP0436,198.07,185.4,0.0,0.936,1,1,43,0,0,0,0,0,0,6.0
+NP0436403,Barpak Sulikot,Rural Municipality,NP0436,200.65,187.0,0.0,0.932,1,0,46,0,0,0,0,0,0,0.0
+NP0436404,Dharche,Rural Municipality,NP0436,651.52,77.1,0.0,0.118,0,0,19,0,0,0,0,0,0,0.0
+NP0436405,Siranchowk,Rural Municipality,NP0436,121.68,262.8,0.0,2.16,0,0,57,0,0,0,0,0,1,0.0
+NP0436406,Aarughat,Rural Municipality,NP0436,160.8,114.6,0.0,0.713,1,0,44,1,0,0,0,0,0,0.0
+NP0436407,Bhimsenthapa,Rural Municipality,NP0436,101.26,218.5,0.0,2.158,1,0,45,1,0,0,0,0,0,0.0
+NP0436408,Shahid Lakhan,Rural Municipality,NP0436,148.98,402.3,0.0,2.7,2,0,55,0,0,0,0,0,0,0.0
+NP0436409,Gandaki,Rural Municipality,NP0436,123.88,338.1,0.0,2.729,0,0,52,0,0,0,0,0,0,0.0
+NP0437301,Madhya Nepal,Municipality,NP0437,113.88,237.3,13.0,2.084,1,0,46,0,0,1,0,0,0,0.0
+NP0437302,Bensishahar,Municipality,NP0437,127.66,250.2,0.0,1.96,1,4,67,2,0,57,4,0,0,70.0
+NP0437303,Sundarbazar,Municipality,NP0437,72.06,223.3,15.2,3.099,5,0,44,1,1,8,0,0,0,0.0
+NP0437304,Rainas,Municipality,NP0437,71.98,205.0,0.0,2.848,6,0,45,0,0,1,73,0,1,0.0
+NP0437401,Kwhola Sothar,Rural Municipality,NP0437,175.41,69.4,0.0,0.396,1,1,5,0,0,0,0,0,0,0.0
+NP0437402,Marshyangdi,Rural Municipality,NP0437,597.35,141.0,0.0,0.236,0,2,5,0,0,0,0,0,0,50.0
+NP0437403,Dordi,Rural Municipality,NP0437,350.98,188.3,0.0,0.536,0,0,58,0,0,0,0,0,0,79.0
+NP0437404,Dudhapokhari,Rural Municipality,NP0437,153.35,132.2,0.0,0.862,0,0,7,0,0,0,0,0,0,8.63
+NP0438401,Ngisyang,Rural Municipality,NP0438,694.78,77.3,0.0,0.111,2,4,5,0,0,0,1,0,1,0.0
+NP0438402,Narpa Bhumi,Rural Municipality,NP0438,837.7,1.5,0.0,0.002,0,0,0,0,0,0,0,0,0,0.0
+NP0438403,Chame,Rural Municipality,NP0438,78.87,20.6,0.0,0.261,1,3,2,0,0,5,2,0,0,0.0
+NP0438404,Nason,Rural Municipality,NP0438,709.7,33.7,0.0,0.047,0,2,3,0,0,0,0,0,0,0.0
+NP0439101,Pokhara,Metropolitan City,NP0439,464.33,2153.5,108.0,4.638,46,129,412,53,6,286,163,40,4,2.5
+NP0439401,Annapurna,Rural Municipality,NP0439,417.82,246.7,24.8,0.59,7,12,72,1,0,35,2,1,7,0.0
+NP0439402,Machhapuchchhre,Rural Municipality,NP0439,544.7,203.5,2.2,0.374,2,3,13,0,0,1,0,0,0,25.0
+NP0439403,Madi,Rural Municipality,NP0439,563.12,209.0,6.7,0.371,1,19,61,0,0,3,0,0,0,0.0
+NP0439404,Rupa,Rural Municipality,NP0439,94.83,227.7,0.0,2.401,1,10,27,0,0,9,0,0,0,0.0
+NP0440301,Shuklagandaki,Municipality,NP0440,164.8,491.8,14.9,2.984,3,4,19,1,0,55,2,5,1,0.0
+NP0440302,Byas,Municipality,NP0440,247.78,707.0,14.7,2.853,3,1,49,1,0,12,1,3,0,0.0
+NP0440303,Bhanu,Municipality,NP0440,184.33,496.2,0.0,2.692,2,0,19,0,0,0,0,1,1,0.0
+NP0440304,Bhimad,Municipality,NP0440,129.32,355.4,9.6,2.748,0,2,7,0,0,2,0,1,1,0.0
+NP0440401,Myagde,Rural Municipality,NP0440,115.39,277.1,20.6,2.401,0,2,2,0,0,2,0,1,0,0.0
+NP0440402,Ghiring,Rural Municipality,NP0440,126.38,284.4,15.4,2.25,2,0,4,1,0,0,0,0,0,0.0
+NP0440403,Rhishing,Rural Municipality,NP0440,215.1,313.5,0.0,1.457,0,0,4,0,0,0,0,0,0,0.0
+NP0440404,Bandipur,Rural Municipality,NP0440,101.56,245.5,13.1,2.417,1,4,27,0,0,18,1,3,0,0.0
+NP0440405,Aanbu Khaireni,Rural Municipality,NP0440,128.02,168.7,19.5,1.318,2,0,6,1,0,7,4,3,0,69.0
+NP0440406,Devghat,Rural Municipality,NP0440,159.48,151.9,0.0,0.952,1,3,28,0,0,0,0,0,0,0.0
+NP0441301,Putalibazar,Municipality,NP0441,147.24,340.8,23.9,2.315,5,12,59,1,0,27,1,1,1,0.0
+NP0441302,Bhirkot,Municipality,NP0441,78.25,175.3,9.3,2.24,3,0,18,0,0,0,0,1,0,0.0
+NP0441303,Galyang,Municipality,NP0441,122.73,295.7,22.6,2.409,0,0,3,0,0,0,0,2,0,0.0
+NP0441304,Walling,Municipality,NP0441,128.42,458.6,13.9,3.571,23,11,80,0,0,24,0,1,0,0.0
+NP0441305,Chapakot,Municipality,NP0441,120.61,320.6,0.0,2.658,2,0,13,0,0,3,0,0,0,0.0
+NP0441401,Aandhikhola,Rural Municipality,NP0441,69.63,121.7,0.0,1.748,2,3,39,0,0,1,0,0,1,0.0
+NP0441402,Phedikhola,Rural Municipality,NP0441,56.74,93.8,9.4,1.653,1,0,1,0,0,0,0,0,0,0.0
+NP0441403,Arjun Choupari,Rural Municipality,NP0441,57.23,143.0,0.0,2.499,0,0,3,0,0,0,0,0,0,0.0
+NP0441404,Biruwa,Rural Municipality,NP0441,95.81,239.1,0.0,2.496,0,3,17,0,0,1,0,0,0,0.0
+NP0441405,Harinas,Rural Municipality,NP0441,87.5,244.6,0.0,2.795,0,0,0,0,0,0,0,0,0,0.0
+NP0441406,Kaligandaki,Rural Municipality,NP0441,73.53,189.7,0.0,2.58,1,0,5,0,0,0,0,1,0,144.0
+NP0442301,Kushma,Municipality,NP0442,93.19,275.7,22.4,2.958,2,0,13,0,0,1,1,2,0,20.0
+NP0442302,Phalebas,Municipality,NP0442,85.72,215.3,0.0,2.512,1,0,3,0,0,0,0,0,0,0.0
+NP0442401,Jaljala,Rural Municipality,NP0442,82.27,214.7,11.4,2.61,2,0,5,0,0,0,0,0,0,0.0
+NP0442402,Modi,Rural Municipality,NP0442,143.63,202.7,6.0,1.411,7,24,63,0,0,25,0,0,3,14.8
+NP0442403,Bihadi,Rural Municipality,NP0442,44.81,133.2,0.0,2.973,0,3,15,0,0,0,0,0,0,0.0
+NP0442404,Mahashila,Rural Municipality,NP0442,49.39,127.0,0.0,2.571,0,2,13,0,0,0,0,0,0,0.0
+NP0442405,Paiyu,Rural Municipality,NP0442,42.65,120.3,0.0,2.821,0,0,0,0,0,0,0,0,0,0.0
+NP0443301,Dhorpatan,Municipality,NP0443,222.86,162.3,5.2,0.728,0,0,0,0,0,0,0,0,0,0.0
+NP0443302,Galkot,Municipality,NP0443,194.41,271.7,35.8,1.398,0,0,1,0,0,0,0,0,0,0.0
+NP0443303,Baglung,Municipality,NP0443,98.92,360.1,11.0,3.64,6,15,147,5,2,3,0,0,0,0.0
+NP0443304,Jaimuni,Municipality,NP0443,118.73,283.9,0.0,2.391,0,10,5,0,0,0,0,0,0,0.0
+NP0443401,Nisikhola,Rural Municipality,NP0443,244.37,134.0,39.8,0.548,0,0,1,0,0,0,0,0,0,0.0
+NP0443402,Tamankhola,Rural Municipality,NP0443,178.03,89.6,0.0,0.503,0,0,1,0,0,0,0,0,0,0.0
+NP0443403,Badigad,Rural Municipality,NP0443,178.69,177.6,19.5,0.994,0,15,61,0,0,0,0,0,0,0.0
+NP0443404,Tarakhola,Rural Municipality,NP0443,129.54,137.9,0.0,1.065,0,0,0,0,0,0,0,0,0,2.5
+NP0443405,Kathekhola,Rural Municipality,NP0443,82.89,230.5,22.2,2.781,1,10,1,0,0,0,0,0,2,0.0
+NP0443406,Bareng,Rural Municipality,NP0443,75.29,82.1,0.0,1.09,0,0,2,0,0,0,0,0,0,0.0
+NP0443598,Dhorpatan (protected area),Protected Area,NP0443,312.13,32.8,0.0,0.105,0,0,0,0,0,0,0,0,0,0.0
+NP0444301,Beni,Municipality,NP0444,76.59,225.9,3.7,2.949,0,0,84,0,0,1,0,0,0,0.0
+NP0444401,Dhawalagiri,Rural Municipality,NP0444,858.72,63.8,0.0,0.074,0,0,1,0,0,0,0,0,0,0.0
+NP0444402,Raghuganga,Rural Municipality,NP0444,379.19,135.0,11.0,0.356,0,0,2,0,0,0,0,0,0,0.0
+NP0444403,Annapurna,Rural Municipality,NP0444,556.53,177.0,17.7,0.318,1,1,49,0,0,0,2,0,1,42.0
+NP0444404,Malika,Rural Municipality,NP0444,147.19,84.1,0.0,0.571,0,0,1,0,0,0,0,0,0,0.0
+NP0444405,Mangala,Rural Municipality,NP0444,88.85,123.0,0.0,1.384,1,0,4,0,0,0,0,0,0,0.0
+NP0444598,Dhorpatan (protected area),Protected Area,NP0444,178.04,0.1,0.0,0.001,0,0,0,0,0,0,0,0,0,0.0
+NP0445401,Lomanthang,Rural Municipality,NP0445,724.17,148.7,34.8,0.205,0,0,3,0,0,0,0,0,0,0.0
+NP0445402,Lo Ghekar Damodarkunda,Rural Municipality,NP0445,1347.5,144.7,41.1,0.107,0,0,0,0,0,0,0,0,0,0.0
+NP0445403,Varagung Muktichhetra,Rural Municipality,NP0445,885.95,201.8,48.5,0.228,1,0,6,0,0,1,1,0,2,0.0
+NP0445404,Gharpajhong,Rural Municipality,NP0445,316.93,91.3,13.6,0.288,0,2,5,0,0,2,9,0,0,0.0
+NP0445405,Thasang,Rural Municipality,NP0445,289.58,66.5,29.1,0.23,0,0,0,0,0,2,0,1,0,0.0
+NP0447301,Madhya Bindu,Municipality,NP0447,233.4,418.0,16.5,1.791,1,0,12,0,0,0,0,0,1,0.0
+NP0447302,Kawasoti,Municipality,NP0447,108.37,536.0,12.7,4.946,9,14,59,3,0,10,1,4,0,0.0
+NP0447303,Devchuli,Municipality,NP0447,112.74,342.6,19.4,3.039,4,14,37,0,0,12,1,1,0,0.0
+NP0447304,Gaidakot,Municipality,NP0447,159.96,458.7,19.2,2.868,2,5,35,8,0,13,0,5,2,0.0
+NP0447401,Baudikali,Rural Municipality,NP0447,91.89,211.4,6.5,2.301,0,0,0,0,0,0,0,0,0,0.0
+NP0447402,Bulingtar,Rural Municipality,NP0447,147.71,241.8,28.5,1.637,0,0,0,0,0,0,0,0,0,0.0
+NP0447403,Hupsekot,Rural Municipality,NP0447,189.25,282.6,6.2,1.493,0,0,9,0,0,1,0,0,0,0.0
+NP0447404,Binayi Tribeni,Rural Municipality,NP0447,288.13,303.6,12.4,1.054,0,2,10,0,0,2,1,1,0,0.0
+NP0447597,Chitawan (protected area),Protected Area,NP0447,94.68,39.0,0.0,0.412,0,0,0,0,0,0,0,0,0,0.0
+NP0546301,Tansen,Municipality,NP0546,109.82,461.3,16.3,4.201,3,4,67,2,0,3,3,1,0,0.0
+NP0546302,Rampur,Municipality,NP0546,123.36,312.0,0.0,2.529,1,0,41,0,1,2,0,0,0,0.0
+NP0546401,Rainadevi Chhahara,Rural Municipality,NP0546,175.91,296.9,0.0,1.688,0,0,59,0,0,0,0,0,0,0.0
+NP0546402,Tinau,Rural Municipality,NP0546,202.02,285.2,19.3,1.412,0,0,7,0,0,0,0,0,0,0.0
+NP0546403,Ribdikot,Rural Municipality,NP0546,124.57,238.7,0.0,1.916,1,0,19,0,0,0,0,0,0,0.0
+NP0546404,Mathagadhi,Rural Municipality,NP0546,215.53,265.2,7.1,1.23,0,0,49,0,0,0,1,0,0,0.0
+NP0546405,Baganaskali,Rural Municipality,NP0546,84.18,276.1,11.3,3.28,0,0,38,0,0,0,0,0,0,0.0
+NP0546406,Purbakhola,Rural Municipality,NP0546,138.07,111.2,0.0,0.805,0,0,45,0,0,0,0,0,0,0.0
+NP0546407,Rambha,Rural Municipality,NP0546,94.14,167.7,4.8,1.781,0,3,47,1,0,0,0,0,0,0.0
+NP0546408,Nisdi,Rural Municipality,NP0546,194.55,224.8,0.0,1.155,1,0,13,0,0,0,0,0,0,0.0
+NP0547301,Sunawal,Municipality,NP0547,173.55,481.7,15.6,2.776,12,1,66,1,0,1,1,6,0,0.0
+NP0547302,Bardaghat,Municipality,NP0547,178.51,491.6,28.8,2.754,11,2,60,3,0,5,0,1,0,0.0
+NP0547303,Ramgram,Municipality,NP0547,93.91,273.1,16.4,2.908,19,0,63,1,0,0,0,1,0,0.0
+NP0547401,Palhinandan,Rural Municipality,NP0547,44.68,128.3,0.5,2.872,7,0,38,0,0,0,0,0,0,0.0
+NP0547402,Sarawal,Rural Municipality,NP0547,73.21,178.7,7.3,2.441,9,0,38,0,0,0,0,2,0,0.0
+NP0547403,Pratapapur,Rural Municipality,NP0547,71.14,288.5,0.0,4.055,10,2,54,0,0,0,0,1,0,15.0
+NP0547404,Susta,Rural Municipality,NP0547,91.25,266.6,0.0,2.922,6,0,40,0,0,2,0,0,0,0.0
+NP0548201,Butwal,Sub-Metropolitan City,NP0548,101.63,653.5,27.6,6.43,19,2,51,3,1,134,2,5,1,0.0
+NP0548301,Sainamaina,Municipality,NP0548,161.22,524.4,20.8,3.253,1,9,47,2,0,4,0,4,0,0.0
+NP0548302,Devdaha,Municipality,NP0548,136.98,405.0,15.8,2.957,0,11,62,2,0,1,0,0,0,0.0
+NP0548303,Tilottama,Municipality,NP0548,126.21,1159.5,34.8,9.187,10,2,68,2,0,105,4,9,2,0.0
+NP0548304,Lumbini Sanskritik,Municipality,NP0548,112.22,287.3,21.5,2.56,0,11,102,0,0,6,4,3,1,0.0
+NP0548305,Siddharthanagar,Municipality,NP0548,36.04,296.7,25.3,8.233,13,61,98,6,1,98,14,13,1,0.0
+NP0548401,Kanchan,Rural Municipality,NP0548,58.51,238.4,13.7,4.075,0,0,30,0,0,1,1,0,0,0.0
+NP0548402,Suddhodhan,Rural Municipality,NP0548,57.57,197.2,0.0,3.425,0,5,46,0,0,0,0,0,0,0.0
+NP0548403,Gaidahawa,Rural Municipality,NP0548,96.8,252.4,18.6,2.607,0,9,60,0,0,0,0,0,0,0.0
+NP0548404,Siyari,Rural Municipality,NP0548,66.36,201.4,0.0,3.035,0,8,53,0,0,1,0,1,0,0.0
+NP0548405,Mayadevi,Rural Municipality,NP0548,72.47,216.3,23.0,2.985,1,18,61,0,0,2,0,6,0,0.0
+NP0548406,Om Satiya,Rural Municipality,NP0548,48.54,166.3,13.1,3.426,0,0,43,0,0,0,0,2,0,0.0
+NP0548407,Rohini,Rural Municipality,NP0548,64.63,180.0,9.7,2.785,0,0,42,0,0,2,0,5,0,0.0
+NP0548408,Kotahimai,Rural Municipality,NP0548,58.26,173.8,0.0,2.983,0,0,38,0,0,0,0,0,0,0.0
+NP0548409,Sammarimai,Rural Municipality,NP0548,50.79,106.9,0.0,2.105,0,0,55,0,0,0,0,0,0,0.0
+NP0548410,Marchawari,Rural Municipality,NP0548,48.56,142.2,3.9,2.928,1,1,40,0,0,0,0,1,0,0.0
+NP0548599,Lumbini Sanskritik (protected area),Protected Area,NP0548,7.86,44.7,12.6,5.687,1,0,0,0,0,3,1,0,0,0.0
+NP0549301,Shivaraj,Municipality,NP0549,284.04,522.9,44.7,1.841,0,12,98,1,0,34,0,3,0,0.0
+NP0549302,Buddhabhumi,Municipality,NP0549,366.68,465.5,17.0,1.269,4,12,93,1,0,30,0,3,2,0.0
+NP0549303,Banganga,Municipality,NP0549,233.69,621.2,16.2,2.658,11,10,91,0,0,68,0,4,0,0.0
+NP0549304,Krishnanagar,Municipality,NP0549,96.63,197.5,23.8,2.044,0,12,75,0,0,20,0,1,0,0.0
+NP0549305,Maharajganj,Municipality,NP0549,112.22,325.2,13.1,2.898,0,9,81,0,0,6,0,0,4,0.0
+NP0549306,Kapilbastu,Municipality,NP0549,136.9,378.1,14.4,2.762,0,7,94,0,0,34,0,1,0,0.0
+NP0549401,Bijayanagar,Rural Municipality,NP0549,173.15,299.8,0.0,1.731,0,9,64,0,0,3,0,0,1,0.0
+NP0549402,Yasodhara,Rural Municipality,NP0549,67.56,209.1,0.0,3.095,1,0,51,0,0,2,0,0,3,0.0
+NP0549403,Mayadevi,Rural Municipality,NP0549,88.53,173.5,3.9,1.96,2,8,81,0,1,11,1,0,0,0.0
+NP0549404,Shuddhodhan,Rural Municipality,NP0549,91.7,160.8,7.2,1.754,0,6,53,0,0,4,0,0,0,0.0
+NP0550301,Bhumikasthan,Municipality,NP0550,159.13,208.9,0.0,1.313,14,0,66,0,0,4,0,0,0,0.0
+NP0550302,Sandhikharka,Municipality,NP0550,129.42,340.9,0.0,2.634,21,0,88,1,0,40,1,3,0,0.0
+NP0550303,Shitaganga,Municipality,NP0550,610.4,409.1,4.1,0.67,26,0,97,0,0,5,0,1,0,0.0
+NP0550401,Malarani,Rural Municipality,NP0550,101.06,312.8,0.0,3.095,10,0,64,0,0,7,0,0,0,0.0
+NP0550402,Chhatradev,Rural Municipality,NP0550,87.63,191.4,0.0,2.184,9,0,54,0,0,10,0,0,0,0.0
+NP0550403,Panini,Rural Municipality,NP0550,151.44,216.4,0.0,1.429,11,0,59,0,0,6,0,0,0,0.0
+NP0551301,Musikot,Municipality,NP0551,114.78,242.6,0.0,2.114,1,0,63,0,0,7,0,0,0,0.0
+NP0551302,Resunga,Municipality,NP0551,83.77,232.8,0.0,2.779,5,2,43,1,0,25,1,2,0,0.0
+NP0551401,Madane,Rural Municipality,NP0551,94.52,173.5,0.0,1.836,7,0,51,0,0,0,0,0,0,0.0
+NP0551402,Malika,Rural Municipality,NP0551,92.5,126.7,0.0,1.37,6,0,8,0,0,4,0,0,0,0.0
+NP0551403,Dhurkot,Rural Municipality,NP0551,83.29,215.1,0.0,2.583,5,0,6,0,0,0,0,0,0,0.0
+NP0551404,Isma,Rural Municipality,NP0551,81.88,148.2,0.0,1.81,3,0,38,0,0,0,0,0,0,0.0
+NP0551405,Gulmi Durbar,Rural Municipality,NP0551,80.01,189.2,0.0,2.365,0,0,36,0,0,5,0,0,0,0.0
+NP0551406,Chandrakot,Rural Municipality,NP0551,105.74,208.8,0.0,1.975,0,0,33,1,0,8,0,0,0,0.0
+NP0551407,Chhatrakot,Rural Municipality,NP0551,87.03,259.1,0.0,2.977,2,0,35,0,0,5,0,0,0,0.0
+NP0551408,Ruruchhetra,Rural Municipality,NP0551,67.37,198.9,0.0,2.952,1,0,48,0,0,15,0,2,0,0.0
+NP0551409,Satyawoti,Rural Municipality,NP0551,115.94,195.9,0.0,1.69,1,2,7,0,0,9,0,0,0,0.0
+NP0551410,Kali Gandaki,Rural Municipality,NP0551,101.03,172.3,0.0,1.705,0,8,53,0,0,5,0,0,0,0.0
+NP0552401,Sisne,Rural Municipality,NP0552,327.05,87.5,35.7,0.268,2,10,45,0,0,0,0,0,0,0.0
+NP0552402,Putha Uttanganga,Rural Municipality,NP0552,560.25,86.6,0.0,0.155,0,15,50,0,0,0,0,0,0,0.0
+NP0552403,Bhoome,Rural Municipality,NP0552,273.62,86.4,38.6,0.316,0,11,57,0,0,0,0,0,0,0.0
+NP0552598,Dhorpatan (protected area),Protected Area,NP0552,521.11,0.0,0.0,0.0,0,0,1,0,0,0,0,0,0,0.0
+NP0554301,Rolpa,Municipality,NP0554,270.36,186.0,0.0,0.688,0,9,51,1,0,7,0,0,0,0.0
+NP0554401,Gangadev,Rural Municipality,NP0554,124.35,134.4,0.0,1.081,0,8,38,0,0,0,0,0,0,0.0
+NP0554402,Pariwartan,Rural Municipality,NP0554,162.99,100.9,0.0,0.619,2,10,50,0,0,0,0,0,0,0.0
+NP0554403,Thawang,Rural Municipality,NP0554,191.06,38.0,0.0,0.199,0,8,23,0,0,2,0,0,0,0.0
+NP0554404,Madi,Rural Municipality,NP0554,129.01,113.5,0.0,0.88,0,8,35,0,0,3,0,0,0,0.0
+NP0554405,Sunchhahari,Rural Municipality,NP0554,277.57,66.6,0.0,0.24,0,10,38,0,0,0,0,0,0,0.0
+NP0554406,Tribeni,Rural Municipality,NP0554,205.31,194.5,0.0,0.947,0,5,41,0,0,2,0,0,0,0.0
+NP0554407,Sunil Smriti,Rural Municipality,NP0554,156.52,152.7,0.0,0.976,1,7,42,0,0,5,0,0,2,0.0
+NP0554408,Lungri,Rural Municipality,NP0554,135.22,81.2,0.0,0.601,0,7,27,0,0,0,0,0,0,0.0
+NP0554409,Runtigadhi,Rural Municipality,NP0554,232.62,277.9,0.0,1.195,1,13,53,0,0,9,0,1,0,0.0
+NP0555301,Sworgadwari,Municipality,NP0555,224.65,245.5,0.0,1.093,1,1,80,0,0,8,0,0,0,0.0
+NP0555302,Pyuthan,Municipality,NP0555,128.95,228.2,0.0,1.77,0,1,74,0,0,28,0,1,0,12.5
+NP0555401,Naubahini,Rural Municipality,NP0555,213.4,113.9,0.0,0.534,0,0,52,0,0,2,0,0,0,0.0
+NP0555402,Gaumukhi,Rural Municipality,NP0555,139.03,129.1,0.0,0.929,0,0,50,0,0,2,0,0,0,0.0
+NP0555403,Jhimaruk,Rural Municipality,NP0555,106.92,166.1,0.0,1.553,0,0,55,0,0,4,0,0,0,0.0
+NP0555404,Mandavi,Rural Municipality,NP0555,113.06,194.2,0.0,1.718,4,0,34,0,0,4,1,1,0,0.0
+NP0555405,Mallarani,Rural Municipality,NP0555,80.08,154.0,0.0,1.923,1,0,38,0,0,2,0,0,0,0.0
+NP0555406,Sarumarani,Rural Municipality,NP0555,157.96,146.7,0.0,0.929,4,4,39,0,0,1,0,0,0,0.0
+NP0555407,Aairawati,Rural Municipality,NP0555,156.73,188.5,0.0,1.203,0,0,51,0,0,2,0,0,0,0.0
+NP0556201,Tulsipur,Sub-Metropolitan City,NP0556,384.45,1256.8,50.1,3.269,30,25,152,8,1,50,1,8,0,0.0
+NP0556202,Ghorahi,Sub-Metropolitan City,NP0556,522.03,1317.7,32.5,2.524,17,10,105,0,0,63,0,6,0,0.0
+NP0556301,Lamahi,Municipality,NP0556,326.54,382.0,65.0,1.17,2,8,11,0,0,15,0,3,1,0.0
+NP0556401,Babai,Rural Municipality,NP0556,257.27,255.6,0.0,0.994,7,7,43,0,0,20,0,0,2,0.0
+NP0556402,Dangisharan,Rural Municipality,NP0556,110.63,194.1,0.0,1.754,2,4,28,0,0,10,0,0,1,0.0
+NP0556403,Shantinagar,Rural Municipality,NP0556,115.96,207.7,0.0,1.791,1,7,34,0,0,7,0,0,0,0.0
+NP0556404,Rajpur,Rural Municipality,NP0556,577.06,247.7,0.0,0.429,0,8,22,0,0,1,0,0,0,0.0
+NP0556405,Bangalachuli,Rural Municipality,NP0556,245.09,277.6,0.0,1.133,1,8,39,0,0,1,0,0,0,0.0
+NP0556406,Gadhawa,Rural Municipality,NP0556,358.48,287.3,7.7,0.801,2,8,42,0,0,5,0,0,0,0.0
+NP0556407,Rapti,Rural Municipality,NP0556,161.04,223.4,15.7,1.387,1,9,34,1,0,11,0,3,0,0.0
+NP0557201,Nepalganj,Sub-Metropolitan City,NP0557,85.84,452.8,31.2,5.275,43,110,218,24,0,70,18,14,0,0.0
+NP0557301,Kohalpur,Municipality,NP0557,184.07,498.3,31.1,2.707,5,24,98,2,0,76,0,8,0,0.0
+NP0557401,Khajura,Rural Municipality,NP0557,101.79,369.3,9.8,3.628,1,18,29,0,0,42,0,1,1,0.0
+NP0557402,Baijanath,Rural Municipality,NP0557,141.52,333.0,24.7,2.353,1,7,56,0,0,26,0,0,0,0.0
+NP0557403,Janaki,Rural Municipality,NP0557,63.25,216.8,9.9,3.428,3,8,48,0,0,8,1,2,0,0.0
+NP0557404,Duduwa,Rural Municipality,NP0557,91.0,259.2,0.0,2.848,2,6,49,0,0,16,0,1,1,0.0
+NP0557405,Rapti Sonari,Rural Municipality,NP0557,1040.89,577.1,64.9,0.554,1,9,69,0,0,17,0,4,2,0.0
+NP0557406,Narainapur,Rural Municipality,NP0557,172.19,197.2,0.0,1.145,1,3,56,0,0,2,0,0,5,0.0
+NP0558301,Rajapur,Municipality,NP0558,126.86,429.8,15.6,3.388,0,3,18,0,0,3,0,4,0,0.0
+NP0558302,Madhuwan,Municipality,NP0558,129.53,473.9,15.7,3.659,0,16,41,0,0,40,0,0,1,0.0
+NP0558303,Thakurbaba,Municipality,NP0558,104.41,287.8,11.3,2.756,0,0,41,0,0,0,3,0,2,0.0
+NP0558304,Gulariya,Municipality,NP0558,118.04,481.1,17.6,4.076,2,15,59,1,0,3,0,3,0,0.0
+NP0558305,Barbardiya,Municipality,NP0558,226.5,691.6,17.8,3.053,0,0,75,0,0,0,0,0,0,0.0
+NP0558306,Bansgadhi,Municipality,NP0558,205.83,447.5,30.6,2.174,1,1,59,0,0,1,0,1,1,0.0
+NP0558401,Geruwa,Rural Municipality,NP0558,78.28,263.9,0.0,3.371,0,1,35,0,0,0,0,0,0,0.0
+NP0558402,Badhaiyatal,Rural Municipality,NP0558,115.04,412.9,12.0,3.589,1,0,53,0,0,1,0,1,0,0.0
+NP0558597,Bardiya (protected area),Protected Area,NP0558,896.25,174.6,30.0,0.195,0,0,0,0,0,0,0,0,0,0.0
+NP0652301,Aathabisakot,Municipality,NP0652,560.17,179.9,0.0,0.321,0,0,1,0,0,1,0,0,0,0.0
+NP0652302,Chaurjahari,Municipality,NP0652,107.31,174.1,0.0,1.622,1,1,13,0,0,11,0,0,0,0.0
+NP0652303,Musikot,Municipality,NP0652,136.03,251.7,49.4,1.85,4,0,11,1,0,8,0,0,0,0.0
+NP0652401,Sanibheri,Rural Municipality,NP0652,133.73,56.9,0.0,0.425,0,0,12,0,0,1,0,0,0,0.0
+NP0652402,Banphikot,Rural Municipality,NP0652,190.34,92.0,0.0,0.483,0,0,0,0,0,0,0,0,0,0.0
+NP0652403,Tribeni,Rural Municipality,NP0652,85.47,126.3,14.2,1.478,0,1,2,0,0,0,0,0,0,0.0
+NP0653301,Banagad Kupinde,Municipality,NP0653,337.96,176.6,0.0,0.523,0,1,27,0,0,0,0,0,0,0.0
+NP0653302,Bagachour,Municipality,NP0653,163.06,199.6,28.0,1.224,0,0,3,0,0,0,0,0,0,0.0
+NP0653303,Sharada,Municipality,NP0653,198.22,189.0,13.0,0.953,1,0,1,0,0,1,0,1,0,0.0
+NP0653401,Kumakh,Rural Municipality,NP0653,177.18,115.1,0.0,0.65,5,0,19,0,0,3,0,0,0,0.0
+NP0653402,Darma,Rural Municipality,NP0653,81.42,69.6,1.3,0.855,0,0,7,0,0,0,0,0,0,0.0
+NP0653403,Siddha Kumakh,Rural Municipality,NP0653,89.31,49.3,14.2,0.552,1,0,1,0,0,0,0,0,0,0.0
+NP0653404,Kalimati,Rural Municipality,NP0653,443.99,174.4,0.0,0.393,0,0,7,0,0,0,0,0,1,0.0
+NP0653405,Chhatreshwori,Rural Municipality,NP0653,150.62,139.7,7.7,0.927,0,1,3,0,0,0,0,0,0,0.0
+NP0653406,Tribeni,Rural Municipality,NP0653,119.04,98.4,7.8,0.827,0,0,4,0,0,1,0,0,0,0.0
+NP0653407,Kapurkot,Rural Municipality,NP0653,119.16,140.1,16.1,1.176,1,1,1,0,0,0,0,0,0,0.0
+NP0659301,Panchapuri,Municipality,NP0659,329.44,321.5,0.0,0.976,1,17,45,1,0,0,0,0,0,0.0
+NP0659302,Bheriganga,Municipality,NP0659,255.93,268.4,40.4,1.049,1,11,61,0,0,2,0,0,0,0.0
+NP0659303,Birendranagar,Municipality,NP0659,244.7,652.8,33.1,2.668,31,6,160,5,4,17,2,7,3,0.0
+NP0659304,Lekabeshi,Municipality,NP0659,180.75,246.1,0.0,1.362,7,4,38,0,0,0,0,0,2,0.0
+NP0659305,Gurbhakot,Municipality,NP0659,228.41,446.0,6.7,1.953,22,3,83,0,0,25,0,0,0,0.0
+NP0659401,Chaukune,Rural Municipality,NP0659,380.4,240.6,0.0,0.632,13,4,46,0,0,0,0,0,0,0.0
+NP0659402,Barahatal,Rural Municipality,NP0659,454.5,372.2,38.5,0.819,2,11,53,0,0,0,0,0,0,0.0
+NP0659403,Chingad,Rural Municipality,NP0659,170.02,105.5,0.0,0.621,0,0,2,0,0,0,0,0,0,0.0
+NP0659404,Simta,Rural Municipality,NP0659,241.45,284.3,0.0,1.177,0,13,65,0,0,0,0,0,0,0.0
+NP0660301,Chhedagad,Municipality,NP0660,284.0,195.9,0.0,0.69,0,14,74,0,0,0,0,0,0,0.0
+NP0660302,Bheri Malika,Municipality,NP0660,219.64,265.5,0.0,1.209,2,0,2,0,0,0,0,0,0,0.0
+NP0660303,Nalgad,Municipality,NP0660,387.29,119.6,0.0,0.309,1,0,5,0,0,0,1,0,0,0.0
+NP0660401,Junichande,Rural Municipality,NP0660,345.95,59.1,0.0,0.171,2,4,46,0,0,0,0,0,0,0.0
+NP0660402,Kuse,Rural Municipality,NP0660,273.81,46.5,0.0,0.17,0,0,1,0,0,0,0,0,0,0.0
+NP0660403,Barekot,Rural Municipality,NP0660,577.22,53.6,0.0,0.093,2,0,16,0,0,1,0,0,1,0.0
+NP0660404,Shivalaya,Rural Municipality,NP0660,134.16,154.5,0.0,1.152,0,0,0,0,0,0,0,0,0,0.0
+NP0661301,Aathbis,Municipality,NP0661,167.78,161.4,46.0,0.962,4,10,36,0,0,1,0,1,0,0.0
+NP0661302,Chamunda Bindrasaini,Municipality,NP0661,90.49,220.2,9.0,2.433,2,17,66,0,0,15,0,0,0,0.0
+NP0661303,Dullu,Municipality,NP0661,156.59,294.5,20.6,1.881,19,3,56,1,0,7,0,0,0,0.0
+NP0661304,Narayan,Municipality,NP0661,110.52,246.6,0.0,2.231,2,1,22,2,0,0,1,1,0,0.0
+NP0661401,Thantikandh,Rural Municipality,NP0661,88.11,91.2,0.0,1.035,3,0,34,0,0,0,0,0,0,0.0
+NP0661402,Bhairabi,Rural Municipality,NP0661,110.34,92.8,0.0,0.841,3,1,32,0,0,0,0,0,0,0.0
+NP0661403,Mahabu,Rural Municipality,NP0661,110.69,68.2,0.0,0.616,3,0,3,0,0,0,0,0,0,0.0
+NP0661404,Naumule,Rural Municipality,NP0661,228.38,123.1,0.0,0.539,1,0,57,0,0,0,0,0,0,0.0
+NP0661405,Gurans,Rural Municipality,NP0661,164.61,176.6,18.9,1.073,0,0,1,0,0,1,0,0,0,0.0
+NP0661406,Dungeshwor,Rural Municipality,NP0661,105.09,90.8,0.0,0.864,1,0,1,0,0,0,0,0,0,0.0
+NP0661407,Bhagawatimai,Rural Municipality,NP0661,151.39,220.7,0.0,1.458,6,0,46,0,0,0,0,0,0,0.0
+NP0662301,Tripurasundari,Municipality,NP0662,393.47,44.0,0.0,0.112,7,2,30,0,0,3,0,0,0,0.0
+NP0662302,Thulibheri,Municipality,NP0662,458.2,41.3,0.0,0.09,6,6,42,0,0,7,0,0,0,0.0
+NP0662401,Shey Phoksundo,Rural Municipality,NP0662,2453.75,44.3,0.0,0.018,7,1,11,0,0,1,0,0,1,0.0
+NP0662402,Jagadulla,Rural Municipality,NP0662,777.43,42.7,0.0,0.055,2,6,10,0,0,1,0,0,0,0.0
+NP0662403,Dolpo Buddha,Rural Municipality,NP0662,1179.94,72.0,0.0,0.061,2,1,1,0,0,1,0,0,0,0.0
+NP0662404,Mudkechula,Rural Municipality,NP0662,250.01,16.3,0.0,0.065,1,10,25,0,0,2,0,0,0,0.0
+NP0662405,Kaike,Rural Municipality,NP0662,466.6,16.2,0.0,0.035,1,4,13,0,0,0,0,0,0,0.0
+NP0662406,Chharka Tangsong,Rural Municipality,NP0662,1965.27,1.1,0.0,0.001,1,3,9,0,0,1,0,0,0,0.0
+NP0663301,Chandannath,Municipality,NP0663,101.97,106.2,6.2,1.041,3,0,33,0,1,22,1,0,3,0.0
+NP0663401,Kanaka Sundari,Rural Municipality,NP0663,225.24,104.7,0.0,0.465,0,10,29,0,0,0,0,0,0,0.0
+NP0663402,Sinja,Rural Municipality,NP0663,153.17,86.5,0.0,0.565,2,6,26,0,0,0,0,0,0,0.0
+NP0663403,Patarasi,Rural Municipality,NP0663,813.76,98.5,0.0,0.121,4,2,33,0,0,2,0,0,2,0.0
+NP0663404,Hima,Rural Municipality,NP0663,132.22,54.3,0.1,0.411,0,0,3,0,0,0,0,0,0,0.0
+NP0663405,Tila,Rural Municipality,NP0663,175.36,69.4,13.5,0.396,3,2,26,1,0,0,0,0,0,0.0
+NP0663406,Tatopani,Rural Municipality,NP0663,525.24,98.1,12.1,0.187,2,9,34,0,0,1,0,0,0,0.0
+NP0663407,Guthichaur,Rural Municipality,NP0663,426.83,100.2,0.0,0.235,0,0,4,0,0,0,0,0,0,0.0
+NP0664301,Raskot,Municipality,NP0664,59.68,53.2,0.0,0.891,6,1,45,1,0,4,0,0,0,0.0
+NP0664302,Khandachakra,Municipality,NP0664,133.15,74.8,42.0,0.562,2,19,53,2,0,14,0,2,0,0.0
+NP0664303,Tilagupha,Municipality,NP0664,262.34,78.3,23.0,0.298,2,8,39,0,0,3,0,0,0,0.0
+NP0664401,Naraharinath,Rural Municipality,NP0664,143.68,30.3,0.0,0.211,11,0,35,0,0,2,0,0,0,0.0
+NP0664402,Sanni Tribeni,Rural Municipality,NP0664,136.55,26.0,0.0,0.19,12,0,27,0,0,3,0,0,0,0.0
+NP0664403,Pachal Jharana,Rural Municipality,NP0664,166.75,58.9,0.0,0.353,6,2,21,0,0,3,0,0,0,0.0
+NP0664404,Palata,Rural Municipality,NP0664,318.56,22.4,0.0,0.07,4,8,55,0,0,1,0,0,0,0.0
+NP0664405,Shuva Kalika,Rural Municipality,NP0664,97.21,8.8,0.0,0.091,0,7,17,0,0,2,0,0,0,0.0
+NP0664406,Mahawai,Rural Municipality,NP0664,321.8,28.4,0.0,0.088,0,3,20,0,0,0,0,0,0,0.0
+NP0665301,Chhayanath Rara,Municipality,NP0665,480.4,128.1,0.0,0.267,7,7,81,1,0,3,1,0,1,0.0
+NP0665401,Khatyad,Rural Municipality,NP0665,280.88,59.4,0.0,0.211,2,2,65,0,0,8,0,0,1,0.0
+NP0665402,Soru,Rural Municipality,NP0665,365.53,13.9,0.0,0.038,0,0,76,0,0,2,1,0,0,0.0
+NP0665403,Mugumakarmarog,Rural Municipality,NP0665,2106.32,36.6,0.0,0.017,0,8,29,0,0,1,0,0,0,0.0
+NP0666401,Namkha,Rural Municipality,NP0666,2416.97,270.6,4.2,0.112,1,6,22,0,0,3,1,0,1,0.0
+NP0666402,Simkot,Rural Municipality,NP0666,785.28,54.4,0.0,0.069,1,6,36,1,0,7,1,0,2,0.0
+NP0666403,Kharpunath,Rural Municipality,NP0666,879.41,36.2,0.0,0.041,4,8,19,0,0,3,0,0,0,0.0
+NP0666404,Sarkegad,Rural Municipality,NP0666,306.46,43.0,0.0,0.14,2,13,41,0,0,4,0,0,1,0.0
+NP0666405,Chankheli,Rural Municipality,NP0666,1309.76,8.8,0.0,0.007,1,11,15,0,0,1,0,0,2,0.0
+NP0666406,Tanjakot,Rural Municipality,NP0666,158.95,11.2,8.0,0.07,0,6,10,0,0,3,0,0,0,0.0
+NP0666407,Adanchuli,Rural Municipality,NP0666,150.49,24.6,14.2,0.163,0,10,17,0,0,2,0,0,1,0.0
+NP0767301,Bungal,Municipality,NP0767,446.7,106.0,0.0,0.237,8,0,36,0,0,0,0,0,2,38.46
+NP0767302,Jayaprithbi,Municipality,NP0767,166.52,152.8,0.0,0.918,1,8,52,0,0,0,3,0,1,0.0
+NP0767401,Saipal,Rural Municipality,NP0767,1465.12,2.2,0.0,0.002,4,1,4,0,0,0,0,0,0,0.0
+NP0767402,Surma,Rural Municipality,NP0767,270.34,52.1,0.0,0.193,1,0,2,0,0,0,0,0,0,0.0
+NP0767403,Talkot,Rural Municipality,NP0767,334.76,22.2,0.0,0.066,3,12,38,0,0,1,0,0,0,0.0
+NP0767404,Bitthadchir,Rural Municipality,NP0767,85.97,65.4,0.0,0.761,5,5,43,1,0,1,0,0,0,0.0
+NP0767405,Kedarsyun,Rural Municipality,NP0767,113.69,65.1,0.0,0.573,3,2,41,0,0,0,1,0,0,15.33
+NP0767406,Durgathali,Rural Municipality,NP0767,61.72,68.8,0.0,1.115,0,0,3,0,0,0,0,0,0,0.0
+NP0767407,Chhabis Pathibhara,Rural Municipality,NP0767,116.13,102.0,0.0,0.878,1,9,46,0,0,0,0,0,0,0.0
+NP0767408,Masta,Rural Municipality,NP0767,109.07,40.8,0.0,0.374,0,0,4,0,0,0,0,0,0,0.0
+NP0767409,Thalara,Rural Municipality,NP0767,105.31,117.7,0.0,1.118,1,9,50,1,0,1,0,0,0,0.0
+NP0767410,Khaptad Chhanna,Rural Municipality,NP0767,113.33,72.8,0.0,0.642,0,0,1,0,0,0,0,0,0,0.0
+NP0767597,Khaptad (protected area),Protected Area,NP0767,69.99,3.2,0.0,0.046,0,0,0,0,0,0,0,0,0,0.0
+NP0768301,Budhinanda,Municipality,NP0768,232.23,40.2,24.5,0.173,0,2,3,0,0,0,0,0,0,0.0
+NP0768302,Badimalika,Municipality,NP0768,275.66,74.3,38.0,0.27,2,2,33,0,0,0,0,0,0,0.0
+NP0768303,Budhiganga,Municipality,NP0768,59.11,109.4,26.1,1.851,1,10,66,0,0,1,0,0,0,0.0
+NP0768304,Tribeni,Municipality,NP0768,170.09,79.9,0.0,0.47,0,0,37,0,0,0,0,0,0,0.0
+NP0768401,Himali,Rural Municipality,NP0768,829.46,29.0,22.4,0.035,0,6,6,0,0,2,0,0,0,0.0
+NP0768402,Gaumul,Rural Municipality,NP0768,314.25,4.9,0.0,0.016,0,9,4,0,0,3,0,0,0,0.0
+NP0768403,Khaptad Chhededaha,Rural Municipality,NP0768,127.33,106.2,0.0,0.834,1,4,8,0,0,2,0,0,0,0.0
+NP0768404,Jagannath,Rural Municipality,NP0768,171.54,39.8,0.0,0.232,0,3,1,0,0,1,0,0,0,0.0
+NP0768405,Swamikartik Khapar,Rural Municipality,NP0768,110.44,10.4,0.0,0.094,0,1,25,0,0,0,0,0,0,0.0
+NP0768597,Khaptad (protected area),Protected Area,NP0768,7.55,0.0,0.0,0.0,0,0,0,0,0,0,0,0,0,0.0
+NP0769301,Sanphebagar,Municipality,NP0769,166.44,172.1,40.7,1.034,2,0,7,0,0,0,0,0,0,0.0
+NP0769302,Mangalsen,Municipality,NP0769,219.79,166.9,22.4,0.759,1,0,3,0,0,0,0,0,0,0.0
+NP0769303,Kamal bazar,Municipality,NP0769,120.61,184.2,15.1,1.527,0,9,48,0,0,0,0,0,0,0.0
+NP0769304,Panchdebal Binayak,Municipality,NP0769,147.56,119.1,20.0,0.807,2,0,1,0,0,0,0,0,0,0.0
+NP0769401,Chaurpati,Rural Municipality,NP0769,181.85,129.6,10.3,0.713,0,0,1,0,0,0,0,0,0,0.0
+NP0769402,Mellekh,Rural Municipality,NP0769,134.58,104.2,0.0,0.774,0,0,1,0,0,0,0,0,0,0.0
+NP0769403,Bannigadhi Jayagadh,Rural Municipality,NP0769,58.18,89.0,15.8,1.53,0,0,0,0,0,1,0,0,0,0.0
+NP0769404,Ramaroshan,Rural Municipality,NP0769,173.1,86.6,0.0,0.5,0,7,38,0,0,0,0,0,0,0.0
+NP0769405,Dhakari,Rural Municipality,NP0769,227.52,73.6,0.0,0.323,0,0,1,0,0,0,0,0,0,0.0
+NP0769406,Turmakhand,Rural Municipality,NP0769,231.76,125.1,0.0,0.54,1,7,75,0,0,0,0,0,0,0.0
+NP0769597,Khaptad (protected area),Protected Area,NP0769,38.74,0.0,0.0,0.0,0,0,0,0,0,0,0,0,0,0.0
+NP0770301,Shikhar,Municipality,NP0770,284.76,159.7,24.9,0.561,0,0,66,0,0,0,0,0,0,0.0
+NP0770302,Dipayal Silgadhi,Municipality,NP0770,126.37,156.8,24.4,1.241,3,0,55,1,0,1,0,1,0,0.0
+NP0770401,Aadarsha,Rural Municipality,NP0770,128.21,110.1,0.0,0.859,0,0,0,0,0,0,0,0,0,0.0
+NP0770402,Sayal,Rural Municipality,NP0770,122.49,69.8,0.0,0.57,0,0,35,0,0,0,0,0,0,0.0
+NP0770403,Purbichouki,Rural Municipality,NP0770,117.43,113.3,30.5,0.965,0,8,37,0,0,5,0,0,0,0.0
+NP0770404,Jorayal,Rural Municipality,NP0770,418.12,155.4,39.0,0.372,3,0,71,0,0,0,0,0,0,0.0
+NP0770405,K.I. Singh,Rural Municipality,NP0770,126.76,124.5,0.0,0.982,0,0,3,0,0,0,0,0,0,0.0
+NP0770406,Badi Kedar,Rural Municipality,NP0770,331.87,66.0,0.0,0.199,0,1,17,0,0,1,1,0,0,0.0
+NP0770407,Bogatan Phudsil,Rural Municipality,NP0770,299.67,82.5,0.0,0.275,0,0,44,0,0,0,0,0,0,0.0
+NP0770597,Khaptad (protected area),Protected Area,NP0770,94.73,0.0,0.0,0.0,0,0,0,0,0,0,0,0,0,0.0
+NP0771201,Dhangadhi,Sub-Metropolitan City,NP0771,261.12,1119.5,45.1,4.287,16,3,130,10,0,115,6,10,4,0.0
+NP0771301,Godawari,Municipality,NP0771,307.85,663.4,55.6,2.155,14,7,75,1,0,23,0,6,0,0.0
+NP0771302,Gauriganga,Municipality,NP0771,243.9,407.3,24.5,1.67,0,0,3,1,0,25,0,2,0,0.0
+NP0771303,Ghodaghodi,Municipality,NP0771,353.74,511.4,14.6,1.446,0,0,4,0,0,26,0,1,0,0.0
+NP0771304,Bhajani,Municipality,NP0771,175.9,493.3,14.0,2.804,13,6,57,1,0,24,0,1,1,0.0
+NP0771305,Tikapur,Municipality,NP0771,118.12,472.1,23.1,3.997,2,2,78,1,0,40,2,1,1,0.0
+NP0771306,Lamki Chuha,Municipality,NP0771,224.62,352.6,26.9,1.57,8,24,86,0,0,0,1,1,0,0.0
+NP0771401,Chure,Rural Municipality,NP0771,492.03,199.8,24.1,0.406,0,0,31,0,0,0,0,0,0,0.0
+NP0771402,Kailari,Rural Municipality,NP0771,232.76,503.2,19.7,2.162,1,0,2,0,0,1,0,0,0,0.0
+NP0771403,Mohanyal,Rural Municipality,NP0771,625.8,50.7,0.0,0.081,0,0,50,0,0,0,0,0,0,0.0
+NP0771404,Joshipur,Rural Municipality,NP0771,65.45,206.7,0.0,3.158,4,2,38,1,0,4,0,5,0,0.0
+NP0771405,Bardagoriya,Rural Municipality,NP0771,77.12,153.5,5.5,1.99,2,1,35,0,0,20,0,0,0,0.0
+NP0771406,Janaki,Rural Municipality,NP0771,107.08,285.7,8.0,2.668,1,2,11,0,0,10,0,0,0,0.0
+NP0772301,Dodhara Chandani,Municipality,NP0772,56.64,247.9,0.0,4.377,1,8,42,0,0,13,0,0,0,0.0
+NP0772302,Bhimdatta,Municipality,NP0772,171.25,633.6,17.0,3.7,4,2,56,4,5,48,3,3,1,0.0
+NP0772303,Bedkot,Municipality,NP0772,159.43,422.3,12.7,2.649,0,1,22,0,0,13,0,1,0,0.0
+NP0772304,Shuklaphanta,Municipality,NP0772,162.11,235.8,7.9,1.455,2,1,23,0,0,19,0,0,0,0.0
+NP0772305,Krishnapur,Municipality,NP0772,252.07,394.6,14.0,1.565,2,12,64,0,0,25,0,0,0,0.0
+NP0772306,Belouri,Municipality,NP0772,123.01,495.2,23.9,4.026,2,6,51,1,0,9,0,0,0,0.0
+NP0772307,Punarbas,Municipality,NP0772,103.43,500.4,18.7,4.838,0,14,46,1,0,25,0,0,0,0.0
+NP0772401,Beldandi,Rural Municipality,NP0772,36.59,193.3,12.6,5.283,0,0,0,0,0,0,0,0,0,0.0
+NP0772402,Laljhadi,Rural Municipality,NP0772,154.21,221.0,0.1,1.433,0,1,21,0,0,0,0,0,0,0.0
+NP0772597,Shuklaphanta (protected area),Protected Area,NP0772,398.9,121.2,19.6,0.304,0,0,1,0,0,0,0,0,0,0.0
+NP0773301,Parashuram,Municipality,NP0773,412.87,270.6,15.5,0.655,1,0,9,0,0,0,0,0,0,0.0
+NP0773302,Amargadhi,Municipality,NP0773,138.98,147.0,36.8,1.058,3,11,38,2,0,2,0,1,0,0.0
+NP0773401,Bhageshwor,Rural Municipality,NP0773,232.73,244.4,0.0,1.05,0,0,37,0,0,0,0,0,0,0.0
+NP0773402,Ajayameru,Rural Municipality,NP0773,148.52,203.2,2.9,1.368,1,2,31,0,0,1,0,0,1,0.0
+NP0773403,Nawadurga,Rural Municipality,NP0773,141.56,139.2,0.0,0.983,0,0,3,0,0,0,0,0,0,0.0
+NP0773404,Aalital,Rural Municipality,NP0773,292.11,139.9,23.4,0.479,0,1,54,0,0,1,0,0,0,0.0
+NP0773405,Ganyapdhura,Rural Municipality,NP0773,135.33,125.5,28.7,0.927,0,0,5,0,0,0,0,0,0,0.0
+NP0774301,Dasharathchand,Municipality,NP0774,134.78,326.9,41.2,2.425,1,17,60,0,0,5,0,0,0,0.0
+NP0774302,Puchaundi,Municipality,NP0774,198.06,135.8,0.0,0.686,6,13,84,0,1,0,0,0,0,0.0
+NP0774303,Melauli,Municipality,NP0774,119.37,141.7,0.0,1.187,0,0,0,0,0,0,0,0,0,0.0
+NP0774304,Patan,Municipality,NP0774,218.71,234.5,42.7,1.072,1,16,65,0,0,0,0,0,0,0.0
+NP0774401,Dilasaini,Rural Municipality,NP0774,124.98,69.5,5.4,0.556,1,0,40,0,1,0,0,0,0,0.0
+NP0774402,Dogada Kedar,Rural Municipality,NP0774,126.05,171.2,42.6,1.358,1,0,7,0,0,0,0,0,0,0.0
+NP0774403,Surnaya,Rural Municipality,NP0774,124.22,136.3,7.7,1.097,0,0,2,0,0,0,0,0,0,0.0
+NP0774404,Pancheshwor,Rural Municipality,NP0774,120.06,172.9,2.1,1.44,0,8,36,0,0,0,0,0,0,0.0
+NP0774405,Shivanath,Rural Municipality,NP0774,81.42,117.8,0.0,1.447,0,15,37,0,0,0,0,0,0,0.0
+NP0774406,Sigas,Rural Municipality,NP0774,244.9,93.1,0.0,0.38,0,0,0,0,0,0,0,0,0,0.0
+NP0775301,Mahakali,Municipality,NP0775,134.76,130.6,48.9,0.969,0,4,49,0,0,14,0,0,0,0.0
+NP0775302,Shailyashikhar,Municipality,NP0775,117.51,102.7,27.2,0.874,0,0,4,0,0,1,1,0,0,30.0
+NP0775401,Byas,Rural Municipality,NP0775,837.66,141.3,57.4,0.169,0,1,0,0,0,0,0,0,1,0.0
+NP0775402,Duhun,Rural Municipality,NP0775,65.19,35.4,4.7,0.543,0,1,0,0,0,0,0,0,0,0.0
+NP0775403,Apihimal,Rural Municipality,NP0775,612.72,10.0,0.0,0.016,0,0,26,0,0,0,0,0,0,0.0
+NP0775404,Malikarjun,Rural Municipality,NP0775,100.54,117.9,26.4,1.173,2,3,2,0,0,0,0,0,0,0.0
+NP0775405,Naugad,Rural Municipality,NP0775,179.85,35.5,0.0,0.197,0,0,44,0,0,0,0,0,0,0.0
+NP0775406,Lekam,Rural Municipality,NP0775,83.75,103.5,0.0,1.236,0,0,1,0,0,0,0,0,0,0.0
+NP0775407,Marma,Rural Municipality,NP0775,207.62,19.6,0.0,0.094,0,0,38,0,0,0,0,0,0,0.0

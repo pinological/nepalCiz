@@ -1,0 +1,29 @@
+[
+ {
+  "id": "nso_nphc2021",
+  "name": "National Population and Housing Census 2021 (NPHC 2021) - public tables",
+  "publisher": "National Statistics Office (NSO, formerly CBS), Government of Nepal",
+  "url": "https://censusnepal.cbs.gov.np/results/downloads (mirror used: https://github.com/manab-prakash/Nepal_census_2021_public_tables)",
+  "license": "Government of Nepal public data (free use with attribution)",
+  "year": 2021,
+  "notes": "Local-level CSV tables Indv01, Indv04, Indv17, Indv55, Indv56, Hhld03, Hhld04, Hhld07, Hhld08, Hhld10, Hhld17, Hhld19 and caste/ethnicity-report xlsx (religion, caste/ethnicity, mother tongue). The official portal timed out, so files came from a verbatim scrape of its download pages; totals checked against the NSO national report."
+ },
+ {
+  "id": "nso_nphc2021_degurba",
+  "name": "NPHC 2021 Degree of Urbanisation (DEGURBA) by ward",
+  "publisher": "National Statistics Office, Nepal",
+  "url": "https://censusnepal.cbs.gov.np/results/downloads",
+  "license": "Government of Nepal public data",
+  "year": 2021,
+  "notes": "Ward-level Urban / Peri-urban / Rural classes; summarised as share of wards per local level."
+ },
+ {
+  "id": "worldpop_2021_r2025a",
+  "name": "WorldPop Global2 population counts 2021, constrained, 100 m (R2025A v1), Nepal",
+  "publisher": "WorldPop, University of Southampton",
+  "url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2021/NPL/v1/100m/constrained/npl_pop_2021_CN_100m_R2025A_v1.tif",
+  "license": "CC BY 4.0",
+  "year": 2021,
+  "notes": "Used only as a within-municipality distribution weight (dasymetric); hex totals are census counts."
+ }
+]

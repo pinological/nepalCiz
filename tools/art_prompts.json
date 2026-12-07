@@ -1,0 +1,1347 @@
+{
+ "style": {
+  "icon": "Single game UI icon, centered, isolated on a plain flat dark charcoal background, painted fantasy strategy-game icon style, bold readable silhouette, rich warm colors, gold rim light, crisp edges, no text, no letters, no border, no frame",
+  "portrait": "Painted portrait for a historical strategy video game advisor screen, head and shoulders, three-quarter view, warm rim light, soft painterly brushwork, dark warm background with subtle Himalayan mountain silhouette, dignified friendly expression, no text",
+  "scene": "Epic painted concept art for a historical strategy video game wonder splash screen, golden hour light, atmospheric depth, highly detailed painterly style, no text, no watermark",
+  "tile": "Top-down three-quarter view of a single flat hexagon-shaped game map terrain tile, hand-painted cheerful strategy-game map art in the style of Civilization VI, soft textured painterly grass, tiny tufts and wildflowers, cute rounded stylized trees, clean readable shapes, the hexagon fills the frame and sits on a plain flat dark background, no text, no UI",
+  "tex": "Seamless tileable top-down game terrain texture, uniform even lighting, no horizon, no perspective vanishing, no vignette, no central focal point, no border, evenly distributed detail across the whole image, hand-painted stylized strategy-game ground texture in the style of Civilization VI, saturated natural colours, no text, no UI",
+  "sprite": "Single isolated game map sprite object, three-quarter isometric view, floating on a plain flat dark charcoal background, no ground, no base plate, no shadow, no surrounding landscape, hand-painted stylized strategy-game art in the style of Civilization VI, crisp clean silhouette, rich detail, no text"
+ },
+ "items": [
+  {
+   "name": "tile_terai_grass",
+   "kind": "tile",
+   "prompt": "Terai lowland grassland, tall golden elephant grass, wildflowers, a few scattered sal trees"
+  },
+  {
+   "name": "tile_terai_paddy",
+   "kind": "tile",
+   "prompt": "Terai rice paddy patchwork, bright green and golden ripe rice fields in rectangular plots with thin earth bunds and a small thatched Tharu hut"
+  },
+  {
+   "name": "tile_sal_forest",
+   "kind": "tile",
+   "prompt": "dense Terai sal forest with tall green trees and ferns, dappled light"
+  },
+  {
+   "name": "tile_jungle",
+   "kind": "tile",
+   "prompt": "humid subtropical jungle with big leafy trees, vines and bamboo clumps, rhino-grass clearing"
+  },
+  {
+   "name": "tile_marsh",
+   "kind": "tile",
+   "prompt": "wetland marsh with reeds, shallow water, lily pads and a heron"
+  },
+  {
+   "name": "tile_siwalik_hills",
+   "kind": "tile",
+   "prompt": "low dry Siwalik Churia hills, brown-green scrub ridges, boulders, sparse trees"
+  },
+  {
+   "name": "tile_hill_terraces",
+   "kind": "tile",
+   "prompt": "Nepali mid-hill terraced farmland: curved stepped terraces of green millet and golden rice following the slope, a small farmhouse with a red tin roof"
+  },
+  {
+   "name": "tile_hill_forest",
+   "kind": "tile",
+   "prompt": "mid-hill forest of rhododendron with red blossoms, pines and oaks, mossy ground"
+  },
+  {
+   "name": "tile_hill_village",
+   "kind": "tile",
+   "prompt": "small Nepali hill village with stone and mud houses with slate roofs on terraces, marigolds, a prayer-flag string"
+  },
+  {
+   "name": "tile_terai_village",
+   "kind": "tile",
+   "prompt": "Terai village with thatched and tin-roofed brick houses, mustard fields, a pond with ducks, bullock cart"
+  },
+  {
+   "name": "tile_newari_city",
+   "kind": "tile",
+   "prompt": "dense Newari city tile: tight red-brick townhouses with carved wooden windows, a three-tier pagoda temple, a stupa, narrow courtyards and tiny people"
+  },
+  {
+   "name": "tile_modern_city",
+   "kind": "tile",
+   "prompt": "Kathmandu-style modern city tile: crowded concrete mid-rise buildings in pastel colours, rooftop water tanks, tangled wires, a few red brick pagoda roofs"
+  },
+  {
+   "name": "tile_stupa_town",
+   "kind": "tile",
+   "prompt": "Buddhist stupa town tile: large white stupa with golden spire and painted eyes at the centre ringed by monasteries and strings of colorful prayer flags"
+  },
+  {
+   "name": "tile_temple_complex",
+   "kind": "tile",
+   "prompt": "Hindu temple complex tile: golden pagoda-roofed temples around a plaza with a sacred pond, marigold garlands, devotees"
+  },
+  {
+   "name": "tile_sherpa_village",
+   "kind": "tile",
+   "prompt": "high-altitude Sherpa village tile: stone houses with blue and green roofs, yak pens, stone walls, prayer flags and a small gompa, barley fields"
+  },
+  {
+   "name": "tile_mountain_rock",
+   "kind": "tile",
+   "prompt": "grey rocky Himalayan foothill mountain tile, steep craggy ridges with scree, a few hardy pines"
+  },
+  {
+   "name": "tile_himal_peak_a",
+   "kind": "tile",
+   "prompt": "Himalayan snow-capped mountain tile, one tall pyramidal snowy peak with blue-grey rock faces and glaciers, wind-blown snow plume"
+  },
+  {
+   "name": "tile_himal_peak_b",
+   "kind": "tile",
+   "prompt": "Himalayan mountain tile, jagged twin snowy summits with a saddle col, snow cornices, deep blue shadows"
+  },
+  {
+   "name": "tile_himal_peak_c",
+   "kind": "tile",
+   "prompt": "Himalayan mountain tile, broad massif with a long snowy ridge line and hanging glaciers, ice cliffs, clouds clinging to the sides"
+  },
+  {
+   "name": "tile_himal_ridge",
+   "kind": "tile",
+   "prompt": "Himalayan high ridge tile, knife-edge snowy ridge with exposed dark rock and ice, prayer flags fluttering on a small col"
+  },
+  {
+   "name": "tile_glacier",
+   "kind": "tile",
+   "prompt": "glacier tile, a river of blue-white ice with crevasses and moraine rubble, a turquoise meltwater pool"
+  },
+  {
+   "name": "tile_alpine_meadow",
+   "kind": "tile",
+   "prompt": "alpine meadow tile just below the snowline, short golden-green grass, dwarf juniper, yaks grazing, small boulders, melting snow patches"
+  },
+  {
+   "name": "tile_mustang_desert",
+   "kind": "tile",
+   "prompt": "Trans-Himalayan high desert tile of Upper Mustang, eroded ochre and red cliffs, dry sandy ground, a whitewashed chorten and prayer flags"
+  },
+  {
+   "name": "tile_tundra_snow",
+   "kind": "tile",
+   "prompt": "snowy tundra plateau tile, flat white snow with sparse frozen grass and rock outcrops, long blue shadows"
+  },
+  {
+   "name": "tile_alpine_lake",
+   "kind": "tile",
+   "prompt": "glacial alpine lake tile, turquoise water ringed by grey rocks and snow patches, floating ice"
+  },
+  {
+   "name": "tile_lake",
+   "kind": "tile",
+   "prompt": "calm blue lowland lake tile with reed shores and a wooden fishing boat"
+  },
+  {
+   "name": "tile_river_gorge",
+   "kind": "tile",
+   "prompt": "deep river gorge tile, white-water river between steep forested cliffs, a rope suspension bridge with prayer flags"
+  },
+  {
+   "name": "tile_farm_mixed",
+   "kind": "tile",
+   "prompt": "patchwork of Nepali farm fields, maize, mustard flowers in yellow, wheat, vegetable rows, bordered by hedgerows and a few trees"
+  },
+  {
+   "name": "tile_tea_garden",
+   "kind": "tile",
+   "prompt": "Ilam tea garden tile, rolling rows of dark green tea bushes on a hillside with tea pluckers in colourful clothes and a small tea factory"
+  },
+  {
+   "name": "tile_dam_hydro",
+   "kind": "tile",
+   "prompt": "hydropower station tile, concrete dam holding a blue reservoir, a penstock pipe running down a green hillside, a powerhouse and pylons"
+  },
+  {
+   "name": "tile_airstrip_himal",
+   "kind": "tile",
+   "prompt": "tiny mountain airstrip tile, a short sloped dirt-and-asphalt runway with a small orange Twin Otter aircraft among steep fields, windsock"
+  },
+  {
+   "name": "food",
+   "kind": "icon",
+   "prompt": "A bundle of golden ripe rice paddy stalks tied with a red string"
+  },
+  {
+   "name": "production",
+   "kind": "icon",
+   "prompt": "A bronze cogwheel with a crossed hammer, heavy metal"
+  },
+  {
+   "name": "gold",
+   "kind": "icon",
+   "prompt": "A small stack of shiny gold coins with a square hole, Nepali mohar coins"
+  },
+  {
+   "name": "science",
+   "kind": "icon",
+   "prompt": "A glowing blue glass flask with a brass astrolabe"
+  },
+  {
+   "name": "culture",
+   "kind": "icon",
+   "prompt": "A red and gold Nepali Lakhey festival mask"
+  },
+  {
+   "name": "faith",
+   "kind": "icon",
+   "prompt": "A pair of hands pressed together in namaste prayer with soft golden glow and a single butter lamp"
+  },
+  {
+   "name": "population",
+   "kind": "icon",
+   "prompt": "Three small silhouettes of people standing together, villagers, warm orange glow"
+  },
+  {
+   "name": "energy",
+   "kind": "icon",
+   "prompt": "A glowing yellow lightning bolt over a small concrete hydropower dam spilling blue water"
+  },
+  {
+   "name": "map",
+   "kind": "icon",
+   "prompt": "A rolled-open old parchment map with mountains drawn on it"
+  },
+  {
+   "name": "compass",
+   "kind": "icon",
+   "prompt": "An ornate brass navigation compass, needle pointing north"
+  },
+  {
+   "name": "mountain",
+   "kind": "icon",
+   "prompt": "A snow-capped Himalayan peak, sharp triangular summit like Machapuchare"
+  },
+  {
+   "name": "temple",
+   "kind": "icon",
+   "prompt": "A small Newari multi-tiered pagoda temple with red brick and gold roof finial"
+  },
+  {
+   "name": "stupa",
+   "kind": "icon",
+   "prompt": "A white Buddhist stupa with a golden spire and painted Buddha eyes, Boudhanath style"
+  },
+  {
+   "name": "dharma",
+   "kind": "icon",
+   "prompt": "A golden Dharma wheel with eight spokes"
+  },
+  {
+   "name": "shield",
+   "kind": "icon",
+   "prompt": "A steel round shield with two crossed Gurkha khukuri knives"
+  },
+  {
+   "name": "airport",
+   "kind": "icon",
+   "prompt": "A small white propeller aircraft flying upward-right"
+  },
+  {
+   "name": "campus",
+   "kind": "icon",
+   "prompt": "A dark blue graduation cap with a gold tassel resting on an open book"
+  },
+  {
+   "name": "warning",
+   "kind": "icon",
+   "prompt": "A cracked earth ground split by an earthquake fissure with orange glow"
+  },
+  {
+   "name": "park",
+   "kind": "icon",
+   "prompt": "A one-horned rhinoceros head in profile among tall green grass"
+  },
+  {
+   "name": "city",
+   "kind": "icon",
+   "prompt": "A tight cluster of red brick Newari townhouses and a pagoda roof"
+  },
+  {
+   "name": "search",
+   "kind": "icon",
+   "prompt": "A brass magnifying glass with a gleaming lens"
+  },
+  {
+   "name": "flag",
+   "kind": "icon",
+   "prompt": "A crimson double-pennant flag with a dark blue border, a white moon and a white sun emblem, fluttering on a pole"
+  },
+  {
+   "name": "scroll",
+   "kind": "icon",
+   "prompt": "An unrolled old paper scroll with a red wax seal"
+  },
+  {
+   "name": "star",
+   "kind": "icon",
+   "prompt": "A five-pointed golden star medallion, polished and glowing"
+  },
+  {
+   "name": "water",
+   "kind": "icon",
+   "prompt": "A glacial blue river wave splashing"
+  },
+  {
+   "name": "trade",
+   "kind": "icon",
+   "prompt": "A loaded cargo truck painted in colorful decorated South Asian truck-art style"
+  },
+  {
+   "name": "remittance",
+   "kind": "icon",
+   "prompt": "A travel suitcase with a paper envelope full of money tucked on top"
+  },
+  {
+   "name": "tourism",
+   "kind": "icon",
+   "prompt": "A trekking backpack with a wooden walking stick and prayer flags"
+  },
+  {
+   "name": "agriculture",
+   "kind": "icon",
+   "prompt": "Green terraced hillside rice fields with a small farmhouse"
+  },
+  {
+   "name": "forest",
+   "kind": "icon",
+   "prompt": "A red rhododendron flower branch, Nepal national flower"
+  },
+  {
+   "name": "health",
+   "kind": "icon",
+   "prompt": "A red medical cross on a white round badge with a green leaf"
+  },
+  {
+   "name": "road",
+   "kind": "icon",
+   "prompt": "A winding mountain road with switchback curves seen from above"
+  },
+  {
+   "name": "glacier",
+   "kind": "icon",
+   "prompt": "A blue glacier ice block with a turquoise glacial lake"
+  },
+  {
+   "name": "flood",
+   "kind": "icon",
+   "prompt": "A muddy brown flood wave crashing over a house roof"
+  },
+  {
+   "name": "landslide",
+   "kind": "icon",
+   "prompt": "A hillside collapsing with falling rocks and dust"
+  },
+  {
+   "name": "literacy",
+   "kind": "icon",
+   "prompt": "A wooden writing slate with chalk and a quill pen"
+  },
+  {
+   "name": "language",
+   "kind": "icon",
+   "prompt": "Two colorful speech bubbles overlapping"
+  },
+  {
+   "name": "industry",
+   "kind": "icon",
+   "prompt": "A small brick factory with a smoking chimney"
+  },
+  {
+   "name": "yak",
+   "kind": "icon",
+   "prompt": "A shaggy black Himalayan yak head"
+  },
+  {
+   "name": "tea",
+   "kind": "icon",
+   "prompt": "A green tea leaf sprig with a small clay tea cup"
+  },
+  {
+   "name": "cardamom",
+   "kind": "icon",
+   "prompt": "Large black cardamom pods with green leaves"
+  },
+  {
+   "name": "timber",
+   "kind": "icon",
+   "prompt": "A stack of cut sal wood logs"
+  },
+  {
+   "name": "maize",
+   "kind": "icon",
+   "prompt": "Two golden maize corn cobs with husks"
+  },
+  {
+   "name": "wheat",
+   "kind": "icon",
+   "prompt": "A bundle of golden wheat ears"
+  },
+  {
+   "name": "potato",
+   "kind": "icon",
+   "prompt": "A few brown potatoes in a small woven basket"
+  },
+  {
+   "name": "fish",
+   "kind": "icon",
+   "prompt": "A silver river fish, mahseer, leaping"
+  },
+  {
+   "name": "stone",
+   "kind": "icon",
+   "prompt": "A block of cut white marble and limestone"
+  },
+  {
+   "name": "info",
+   "kind": "icon",
+   "prompt": "A round blue enamel badge with a golden question mark"
+  },
+  {
+   "name": "adv_economic",
+   "kind": "portrait",
+   "prompt": "Middle-aged Nepali woman merchant banker in a dhaka topi-patterned shawl, holding a ledger, Newar features"
+  },
+  {
+   "name": "adv_science",
+   "kind": "portrait",
+   "prompt": "Young Nepali scientist with glasses and a lab coat over a kurta, holding a tablet"
+  },
+  {
+   "name": "adv_culture",
+   "kind": "portrait",
+   "prompt": "Elderly Newari master woodcarver with a black Bhadgaule topi, smiling, wood shavings"
+  },
+  {
+   "name": "adv_faith",
+   "kind": "portrait",
+   "prompt": "Serene Buddhist monk in maroon robes with prayer beads, Sherpa features"
+  },
+  {
+   "name": "adv_military",
+   "kind": "portrait",
+   "prompt": "Gurkha soldier officer in green uniform with a slouch hat, khukuri at the belt, proud"
+  },
+  {
+   "name": "adv_foreign",
+   "kind": "portrait",
+   "prompt": "Nepali diplomat woman in a sari with a passport and globe, worldly expression"
+  },
+  {
+   "name": "adv_agriculture",
+   "kind": "portrait",
+   "prompt": "Tharu farmer woman from the Terai with traditional jewelry, holding a sickle and rice sheaf"
+  },
+  {
+   "name": "adv_disaster",
+   "kind": "portrait",
+   "prompt": "Nepali rescue worker in an orange safety helmet and high-visibility vest, determined"
+  },
+  {
+   "name": "adv_energy",
+   "kind": "portrait",
+   "prompt": "Nepali hydropower engineer in a white hard hat with a dam behind him"
+  },
+  {
+   "name": "adv_explorer",
+   "kind": "portrait",
+   "prompt": "Weathered Sherpa mountaineer with goggles on forehead, down jacket, prayer flags behind"
+  },
+  {
+   "name": "wonder_everest",
+   "kind": "scene",
+   "prompt": "Mount Everest (Sagarmatha) summit pyramid towering above glaciers, with prayer flags in the foreground"
+  },
+  {
+   "name": "wonder_lumbini",
+   "kind": "scene",
+   "prompt": "Lumbini Maya Devi Temple, white temple with sacred pond and Bodhi tree with prayer flags, birthplace of Buddha"
+  },
+  {
+   "name": "wonder_pashupatinath",
+   "kind": "scene",
+   "prompt": "Pashupatinath temple with golden pagoda roofs on the Bagmati river banks, ghats, evening aarti lamps"
+  },
+  {
+   "name": "wonder_boudhanath",
+   "kind": "scene",
+   "prompt": "Boudhanath great white stupa with all-seeing eyes and strings of prayer flags, pigeons, Kathmandu"
+  },
+  {
+   "name": "wonder_swayambhu",
+   "kind": "scene",
+   "prompt": "Swayambhunath stupa on a forested hilltop above Kathmandu valley, monkeys on steps"
+  },
+  {
+   "name": "wonder_kathmandu_durbar",
+   "kind": "scene",
+   "prompt": "Kathmandu Durbar Square with multi-tiered pagoda temples and old royal palace, crowds"
+  },
+  {
+   "name": "wonder_patan",
+   "kind": "scene",
+   "prompt": "Patan Durbar Square with Krishna Mandir stone shikhara temple and carved wooden palaces"
+  },
+  {
+   "name": "wonder_bhaktapur",
+   "kind": "scene",
+   "prompt": "Bhaktapur Nyatapola five-storey pagoda temple with stone guardian statues on the stairs"
+  },
+  {
+   "name": "wonder_changunarayan",
+   "kind": "scene",
+   "prompt": "Changu Narayan ancient two-tiered pagoda temple on a hilltop, intricate carved struts"
+  },
+  {
+   "name": "wonder_chitwan",
+   "kind": "scene",
+   "prompt": "Chitwan National Park, one-horned rhino in tall elephant grass by a misty river, sal forest"
+  },
+  {
+   "name": "wonder_sagarmatha_np",
+   "kind": "scene",
+   "prompt": "Sagarmatha National Park, Tengboche monastery with Ama Dablam behind, rhododendron forest"
+  },
+  {
+   "name": "wonder_annapurna",
+   "kind": "scene",
+   "prompt": "Annapurna massif and Machapuchare fishtail peak reflected in Phewa Lake at sunrise, Pokhara"
+  },
+  {
+   "name": "wonder_kangchenjunga",
+   "kind": "scene",
+   "prompt": "Kangchenjunga massif five summits glowing pink at sunrise over a sea of clouds"
+  },
+  {
+   "name": "wonder_rara",
+   "kind": "scene",
+   "prompt": "Rara Lake, deep blue alpine lake surrounded by pine forest and snowy ridges, Karnali"
+  },
+  {
+   "name": "wonder_muktinath",
+   "kind": "scene",
+   "prompt": "Muktinath temple in the arid Mustang high valley with 108 water spouts and prayer flags"
+  },
+  {
+   "name": "wonder_janakpur",
+   "kind": "scene",
+   "prompt": "Janaki Mandir in Janakpur, white Mughal-Rajput style palace temple with domes, festival crowd"
+  },
+  {
+   "name": "wonder_tamakoshi",
+   "kind": "scene",
+   "prompt": "Upper Tamakoshi hydropower project, concrete dam in a deep Himalayan gorge with turbulent river"
+  },
+  {
+   "name": "wonder_tilicho",
+   "kind": "scene",
+   "prompt": "Tilicho Lake, turquoise high-altitude lake beneath icy cliffs and glaciers"
+  },
+  {
+   "name": "wonder_gosaikunda",
+   "kind": "scene",
+   "prompt": "Gosaikunda sacred alpine lake with pilgrims, stones and snowy hills"
+  },
+  {
+   "name": "wonder_university",
+   "kind": "scene",
+   "prompt": "Tribhuvan University campus in Kirtipur with a large brick academic building and students"
+  },
+  {
+   "name": "wonder_generic",
+   "kind": "scene",
+   "prompt": "Panorama of Himalayan peaks above terraced green hills and a small village with a pagoda"
+  },
+  {
+   "name": "title",
+   "kind": "scene",
+   "prompt": "Grand title-screen panorama of Nepal: Kathmandu valley pagodas and stupa in the foreground, terraced hills in the middle, the Himalaya range glowing in sunrise behind, sweeping eagle view"
+  },
+  {
+   "name": "tile_boudhanath",
+   "kind": "tile",
+   "prompt": "Boudhanath great white stupa of Kathmandu as a hex tile: huge white dome, golden square tower with painted Buddha eyes, 13-step spire, colourful prayer flags radiating down, circular plaza with monks, shops and pigeons"
+  },
+  {
+   "name": "tile_swayambhu",
+   "kind": "tile",
+   "prompt": "Swayambhunath monkey temple hex tile: white stupa with golden spire on a forested hilltop, long stone stairway, small shrines, monkeys, prayer flags"
+  },
+  {
+   "name": "tile_pashupatinath",
+   "kind": "tile",
+   "prompt": "Pashupatinath temple hex tile: golden pagoda-roofed main temple beside the Bagmati river with stone ghats, sadhus, smaller shrines and trees"
+  },
+  {
+   "name": "tile_durbar_square",
+   "kind": "tile",
+   "prompt": "Kathmandu Durbar Square hex tile: brick plaza with multi-tiered pagoda temples, old royal palace with carved wooden windows, market stalls and crowds"
+  },
+  {
+   "name": "tile_patan_durbar",
+   "kind": "tile",
+   "prompt": "Patan Durbar Square hex tile: stone Krishna Mandir shikhara temple, carved palace with courtyards, brick plaza, bronze lion statues"
+  },
+  {
+   "name": "tile_bhaktapur",
+   "kind": "tile",
+   "prompt": "Bhaktapur hex tile: Nyatapola five-tier pagoda on a stepped plinth with guardian statues, pottery square with drying clay pots, red brick houses"
+  },
+  {
+   "name": "tile_lumbini",
+   "kind": "tile",
+   "prompt": "Lumbini hex tile: white Maya Devi Temple beside the sacred pond, Ashoka pillar, Bodhi tree with prayer flags, monastery gardens with monks"
+  },
+  {
+   "name": "tile_janakpur",
+   "kind": "tile",
+   "prompt": "Janakpur hex tile: white Janaki Mandir palace-temple with domes and arches beside a big stepped pond with devotees"
+  },
+  {
+   "name": "tile_pokhara",
+   "kind": "tile",
+   "prompt": "Pokhara lakeside hex tile: calm Phewa Lake with colourful paddle boats, tiny island Barahi temple, lakeside cafés, snowy Machapuchare behind"
+  },
+  {
+   "name": "tile_chitwan_park",
+   "kind": "tile",
+   "prompt": "Chitwan National Park hex tile: one-horned rhino and a tiger in tall grass beside a river with a gharial, elephant safari, sal forest"
+  },
+  {
+   "name": "tile_everest_basecamp",
+   "kind": "tile",
+   "prompt": "Everest Base Camp hex tile: colourful tents on glacier moraine, Khumbu icefall, prayer flags and a stone memorial cairn, yellow expedition tents"
+  },
+  {
+   "name": "tile_gompa",
+   "kind": "tile",
+   "prompt": "Himalayan monastery hex tile: whitewashed and red gompa with golden roof ornaments on a cliff, prayer wheels, monks, juniper smoke"
+  },
+  {
+   "name": "tile_bazaar",
+   "kind": "tile",
+   "prompt": "Nepali hill bazaar hex tile: narrow street of colourful shop fronts, hanging sacks, a tempo three-wheeler and a decorated truck, mountain bus"
+  },
+  {
+   "name": "tile_border_post",
+   "kind": "tile",
+   "prompt": "Terai border trade post hex tile: border gate with Nepal flag, customs sheds, trucks queued, dry port warehouses"
+  },
+  {
+   "name": "boudhanath",
+   "kind": "icon",
+   "prompt": "Boudhanath stupa icon, white dome with golden tower and painted Buddha eyes and prayer flags"
+  },
+  {
+   "name": "swayambhu",
+   "kind": "icon",
+   "prompt": "Swayambhunath stupa on a hill with a long staircase and a monkey"
+  },
+  {
+   "name": "pashupatinath",
+   "kind": "icon",
+   "prompt": "Golden-roofed Pashupatinath temple with a small flame lit at its door"
+  },
+  {
+   "name": "durbar_square",
+   "kind": "icon",
+   "prompt": "Kathmandu Durbar Square: three-tier red brick pagoda temple with carved wooden struts"
+  },
+  {
+   "name": "kumari",
+   "kind": "icon",
+   "prompt": "Newari Kumari living goddess young girl in red dress with golden crown and a third-eye mark, ornate"
+  },
+  {
+   "name": "prayer_flags",
+   "kind": "icon",
+   "prompt": "A string of five colourful Tibetan prayer flags (blue, white, red, green, yellow) fluttering between two poles"
+  },
+  {
+   "name": "prayer_wheel",
+   "kind": "icon",
+   "prompt": "A golden Tibetan prayer wheel mani cylinder with engraved mantras"
+  },
+  {
+   "name": "singing_bowl",
+   "kind": "icon",
+   "prompt": "A Himalayan bronze singing bowl with a wooden striker"
+  },
+  {
+   "name": "thangka",
+   "kind": "icon",
+   "prompt": "A small framed Tibetan thangka painting of a mandala with silk brocade border"
+  },
+  {
+   "name": "khukuri",
+   "kind": "icon",
+   "prompt": "A curved Gurkha khukuri knife in its wooden scabbard with a brass ornament"
+  },
+  {
+   "name": "dhaka_topi",
+   "kind": "icon",
+   "prompt": "A Nepali dhaka topi cap with its colourful geometric woven pattern"
+  },
+  {
+   "name": "momo",
+   "kind": "icon",
+   "prompt": "A bamboo steamer basket of Nepali momo dumplings with red chutney"
+  },
+  {
+   "name": "dal_bhat",
+   "kind": "icon",
+   "prompt": "A thali plate of Nepali dal bhat: rice, lentil soup, vegetables and pickles"
+  },
+  {
+   "name": "rhino",
+   "kind": "icon",
+   "prompt": "A one-horned Asian rhinoceros, armour-plated skin, standing in profile"
+  },
+  {
+   "name": "tiger",
+   "kind": "icon",
+   "prompt": "A Bengal tiger head, orange with black stripes, intense eyes"
+  },
+  {
+   "name": "elephant",
+   "kind": "icon",
+   "prompt": "An Asian elephant with decorated painted forehead cloth"
+  },
+  {
+   "name": "monal",
+   "kind": "icon",
+   "prompt": "A Himalayan monal pheasant, Nepal's national bird, rainbow iridescent feathers"
+  },
+  {
+   "name": "buffalo",
+   "kind": "icon",
+   "prompt": "A water buffalo head with curved horns"
+  },
+  {
+   "name": "goat",
+   "kind": "icon",
+   "prompt": "A Himalayan mountain goat with curved horns"
+  },
+  {
+   "name": "hotel",
+   "kind": "icon",
+   "prompt": "A cozy trekking lodge teahouse building with a wooden balcony and a lit window"
+  },
+  {
+   "name": "bank",
+   "kind": "icon",
+   "prompt": "A small bank building with columns and a gold coin above the door"
+  },
+  {
+   "name": "telecom",
+   "kind": "icon",
+   "prompt": "A cellphone tower mast with signal waves"
+  },
+  {
+   "name": "milk",
+   "kind": "icon",
+   "prompt": "A metal milk can with a splash of milk"
+  },
+  {
+   "name": "trekking_boots",
+   "kind": "icon",
+   "prompt": "A pair of sturdy brown trekking boots with red laces"
+  },
+  {
+   "name": "ice_axe",
+   "kind": "icon",
+   "prompt": "A mountaineering ice axe crossed with a rope coil"
+  },
+  {
+   "name": "cable_car",
+   "kind": "icon",
+   "prompt": "A red cable car gondola on a wire above green hills"
+  },
+  {
+   "name": "tempo",
+   "kind": "icon",
+   "prompt": "A colourful decorated Nepali three-wheeled electric tempo taxi"
+  },
+  {
+   "name": "bus",
+   "kind": "icon",
+   "prompt": "A brightly decorated Nepali mountain bus with luggage on the roof"
+  },
+  {
+   "name": "rickshaw",
+   "kind": "icon",
+   "prompt": "A decorated cycle rickshaw with painted flowers"
+  },
+  {
+   "name": "river",
+   "kind": "icon",
+   "prompt": "A winding blue river between green banks seen from above"
+  },
+  {
+   "name": "bridge",
+   "kind": "icon",
+   "prompt": "A rope suspension bridge hung with prayer flags over a gorge"
+  },
+  {
+   "name": "herb",
+   "kind": "icon",
+   "prompt": "A bundle of medicinal Himalayan herbs with yarsagumba caterpillar fungus"
+  },
+  {
+   "name": "pashmina",
+   "kind": "icon",
+   "prompt": "A folded pashmina wool shawl in rich red and gold"
+  },
+  {
+   "name": "marigold",
+   "kind": "icon",
+   "prompt": "A marigold flower garland, orange and yellow, tied with a ribbon"
+  },
+  {
+   "name": "butter_lamp",
+   "kind": "icon",
+   "prompt": "A brass butter lamp diya with a bright flame"
+  },
+  {
+   "name": "mandala",
+   "kind": "icon",
+   "prompt": "A circular colourful Buddhist sand mandala pattern"
+  },
+  {
+   "name": "ghat",
+   "kind": "icon",
+   "prompt": "Stone cremation ghat steps beside a river with a small temple, serene"
+  },
+  {
+   "name": "snow_leopard",
+   "kind": "icon",
+   "prompt": "A snow leopard head, pale spotted fur, piercing eyes"
+  },
+  {
+   "name": "red_panda",
+   "kind": "icon",
+   "prompt": "A red panda sitting on a branch"
+  },
+  {
+   "name": "everest",
+   "kind": "icon",
+   "prompt": "Mount Everest summit pyramid with a plume of snow and a golden sun behind"
+  },
+  {
+   "name": "tile_hill_terraces_b",
+   "kind": "tile",
+   "prompt": "mid-hill terraced slopes of fresh bright green rice seedlings, curved stepped terraces with thin water channels reflecting the sky, absolutely no buildings, no houses, no people"
+  },
+  {
+   "name": "tile_hill_terraces_c",
+   "kind": "tile",
+   "prompt": "terraced hillside with golden ripe millet and yellow maize on stepped terraces, a few small trees on the terrace edges, absolutely no buildings, no houses, no people"
+  },
+  {
+   "name": "tile_hill_terraces_d",
+   "kind": "tile",
+   "prompt": "steep hillside terraces with stone retaining walls, mixed green and brown harvested plots, scattered bushes, absolutely no buildings, no houses, no people"
+  },
+  {
+   "name": "tile_hill_forest_b",
+   "kind": "tile",
+   "prompt": "lush mid-hill mixed forest of broadleaf trees with a small meadow clearing and a thin stream, absolutely no buildings, no houses, no people"
+  },
+  {
+   "name": "tile_hill_forest_c",
+   "kind": "tile",
+   "prompt": "pine and oak forest on a gentle hillside with mossy boulders and ferns, absolutely no buildings, no houses, no people"
+  },
+  {
+   "name": "tile_hill_forest_d",
+   "kind": "tile",
+   "prompt": "hillside covered in red-flowering rhododendron and dark green trees, misty, absolutely no buildings, no houses, no people"
+  },
+  {
+   "name": "tile_terai_paddy_b",
+   "kind": "tile",
+   "prompt": "flooded rice paddy plots reflecting the sky with young green seedlings in neat rows and earth bunds, absolutely no buildings, no houses, no people"
+  },
+  {
+   "name": "tile_terai_paddy_c",
+   "kind": "tile",
+   "prompt": "Terai crop plots of green wheat and yellow mustard flowers separated by hedgerows with mango trees, absolutely no buildings, no houses, no people"
+  },
+  {
+   "name": "tile_sal_forest_b",
+   "kind": "tile",
+   "prompt": "tall straight sal trees with sunlit forest floor, ferns and fallen leaves, absolutely no buildings, no houses, no people"
+  },
+  {
+   "name": "tile_jungle_b",
+   "kind": "tile",
+   "prompt": "dense humid jungle with giant leafy trees, bamboo and tall grass clearing, absolutely no buildings, no houses, no people"
+  },
+  {
+   "name": "tile_grass_b",
+   "kind": "tile",
+   "prompt": "Terai grassland with tall green-gold grass swaying, a lone silk-cotton tree with red blossoms, absolutely no buildings, no houses, no people"
+  },
+  {
+   "name": "tile_scrub",
+   "kind": "tile",
+   "prompt": "dry scrubland with thorny bushes, pale earth and scattered rocks, a few acacia trees, absolutely no buildings, no houses, no people"
+  },
+  {
+   "name": "tile_hill_grass",
+   "kind": "tile",
+   "prompt": "gentle green grassy hill pasture with wildflowers, a few rhododendron shrubs and small boulders, absolutely no buildings, no houses, no people"
+  },
+  {
+   "name": "tile_alpine_meadow_b",
+   "kind": "tile",
+   "prompt": "high alpine meadow with short brown-gold grass, juniper bushes and scattered rocks, patches of old snow, absolutely no buildings, no houses, no people"
+  },
+  {
+   "name": "tile_himal_foothill",
+   "kind": "tile",
+   "prompt": "steep forested Himalayan foothill ridge with distant snow peaks painted on the horizon, dark green conifers, absolutely no buildings, no houses, no people"
+  },
+  {
+   "name": "tex_terai_grass",
+   "kind": "tex",
+   "prompt": "tall golden-green elephant grass meadow with tiny scattered wildflowers"
+  },
+  {
+   "name": "tex_grass",
+   "kind": "tex",
+   "prompt": "lush short green grass with clover, tiny white and purple wildflowers and a few small stones"
+  },
+  {
+   "name": "tex_paddy",
+   "kind": "tex",
+   "prompt": "flooded rice paddies viewed from above, rows of bright green seedlings inside curved earth bunds reflecting the sky, many plots"
+  },
+  {
+   "name": "tex_paddy_gold",
+   "kind": "tex",
+   "prompt": "golden ripe rice paddy plots separated by thin earth bunds, viewed from above, many plots"
+  },
+  {
+   "name": "tex_farm",
+   "kind": "tex",
+   "prompt": "patchwork of mustard-yellow flowering plots, green wheat plots and brown ploughed plots with hedgerow lines"
+  },
+  {
+   "name": "tex_sal_forest",
+   "kind": "tex",
+   "prompt": "dense sal forest canopy seen from above, round tree crowns in varied greens, sunlit gaps"
+  },
+  {
+   "name": "tex_jungle",
+   "kind": "tex",
+   "prompt": "dense tropical jungle canopy seen from above, big leaves, palms and bamboo clumps"
+  },
+  {
+   "name": "tex_hill_forest",
+   "kind": "tex",
+   "prompt": "mixed broadleaf and oak forest canopy seen from above, varied greens, a few red flowering rhododendron crowns"
+  },
+  {
+   "name": "tex_rhodo",
+   "kind": "tex",
+   "prompt": "rhododendron forest seen from above, many red-blooming tree crowns among dark green foliage"
+  },
+  {
+   "name": "tex_conifer",
+   "kind": "tex",
+   "prompt": "dark green pine and fir forest canopy seen from above, pointed conifer crowns"
+  },
+  {
+   "name": "tex_terraces",
+   "kind": "tex",
+   "prompt": "stepped hillside terraces of fresh green crops following the contours, seen from above at an angle, many curved terrace bands"
+  },
+  {
+   "name": "tex_terraces_gold",
+   "kind": "tex",
+   "prompt": "stepped hillside terraces of golden ripe millet following the contours, many curved terrace bands"
+  },
+  {
+   "name": "tex_meadow",
+   "kind": "tex",
+   "prompt": "alpine meadow of brown-gold grass with juniper shrubs and scattered grey rocks"
+  },
+  {
+   "name": "tex_scrub",
+   "kind": "tex",
+   "prompt": "dry scrubland, pale dusty earth with thorny bushes and small rocks"
+  },
+  {
+   "name": "tex_desert",
+   "kind": "tex",
+   "prompt": "ochre Trans-Himalayan high desert, eroded sand and gravel with wind ripples"
+  },
+  {
+   "name": "tex_tundra",
+   "kind": "tex",
+   "prompt": "frozen alpine tundra, grey rocks, sparse yellow-grey grass and patches of old snow"
+  },
+  {
+   "name": "tex_snow",
+   "kind": "tex",
+   "prompt": "fresh snow field with soft wind ripples and pale blue shadows"
+  },
+  {
+   "name": "tex_ice",
+   "kind": "tex",
+   "prompt": "glacier ice surface, blue-white with cracks, crevasses and meltwater streaks"
+  },
+  {
+   "name": "tex_rock",
+   "kind": "tex",
+   "prompt": "grey rocky mountainside surface, cliffs, scree and ledges, seen from above"
+  },
+  {
+   "name": "tex_water",
+   "kind": "tex",
+   "prompt": "clear blue lake water with gentle ripples and soft light"
+  },
+  {
+   "name": "tex_marsh",
+   "kind": "tex",
+   "prompt": "marsh wetland with reeds, shallow dark water pools and lily pads"
+  },
+  {
+   "name": "spr_peak_a",
+   "kind": "sprite",
+   "prompt": "tall pyramidal Himalayan snow peak with blue-grey rock faces, glaciers and a wind-blown snow plume"
+  },
+  {
+   "name": "spr_peak_b",
+   "kind": "sprite",
+   "prompt": "jagged twin-summit Himalayan snow mountain with a saddle, snow cornices and deep blue shadows"
+  },
+  {
+   "name": "spr_peak_c",
+   "kind": "sprite",
+   "prompt": "broad Himalayan massif with a long snowy ridgeline, hanging glaciers and ice cliffs"
+  },
+  {
+   "name": "spr_ridge",
+   "kind": "sprite",
+   "prompt": "low snowy Himalayan ridge with exposed dark rock and ice, a few prayer flags"
+  },
+  {
+   "name": "spr_rock_mtn",
+   "kind": "sprite",
+   "prompt": "grey rocky mountain with scree slopes and a few dark pines at its base"
+  },
+  {
+   "name": "spr_hill",
+   "kind": "sprite",
+   "prompt": "rounded green hill covered in terraces and a few trees"
+  },
+  {
+   "name": "spr_hill_b",
+   "kind": "sprite",
+   "prompt": "forested hill with oak and rhododendron trees and a rocky outcrop"
+  },
+  {
+   "name": "spr_village_hill",
+   "kind": "sprite",
+   "prompt": "small hill village of 5 stone and mud houses with slate roofs on terraces with marigold gardens"
+  },
+  {
+   "name": "spr_village_terai",
+   "kind": "sprite",
+   "prompt": "small Terai village of 5 thatched and tin-roofed brick houses with trees and a haystack"
+  },
+  {
+   "name": "spr_village_sherpa",
+   "kind": "sprite",
+   "prompt": "small Sherpa village of 5 stone houses with blue and green roofs and yak pens, prayer flags"
+  },
+  {
+   "name": "spr_town_newari",
+   "kind": "sprite",
+   "prompt": "dense Newari town: red-brick townhouses with carved wooden windows around a three-tier pagoda temple and a small stupa"
+  },
+  {
+   "name": "spr_city_modern",
+   "kind": "sprite",
+   "prompt": "dense modern Nepali city block: pastel concrete mid-rise buildings, rooftop water tanks, a few red brick pagoda roofs"
+  },
+  {
+   "name": "spr_city_big",
+   "kind": "sprite",
+   "prompt": "large dense Kathmandu-style city cluster: brick pagodas, stupa and concrete buildings densely packed"
+  },
+  {
+   "name": "spr_boudhanath",
+   "kind": "sprite",
+   "prompt": "Boudhanath great white stupa with golden tower, painted Buddha eyes and prayer flags radiating down, circular plinth"
+  },
+  {
+   "name": "spr_swayambhu",
+   "kind": "sprite",
+   "prompt": "Swayambhunath white stupa with golden spire on a small forested hill with stairway"
+  },
+  {
+   "name": "spr_pashupatinath",
+   "kind": "sprite",
+   "prompt": "Pashupatinath golden-roofed pagoda temple complex with small shrines"
+  },
+  {
+   "name": "spr_durbar",
+   "kind": "sprite",
+   "prompt": "Kathmandu Durbar Square: several multi-tiered pagoda temples and a carved wooden royal palace on a brick plaza"
+  },
+  {
+   "name": "spr_patan",
+   "kind": "sprite",
+   "prompt": "Patan Durbar Square: stone shikhara temple and carved palace on a brick plaza"
+  },
+  {
+   "name": "spr_bhaktapur",
+   "kind": "sprite",
+   "prompt": "Bhaktapur Nyatapola five-tier pagoda temple on a stepped plinth with guardian statues"
+  },
+  {
+   "name": "spr_lumbini",
+   "kind": "sprite",
+   "prompt": "Lumbini white Maya Devi temple with sacred pond, Ashoka pillar and a Bodhi tree with prayer flags"
+  },
+  {
+   "name": "spr_janaki",
+   "kind": "sprite",
+   "prompt": "Janaki Mandir white palace temple with domes and arches"
+  },
+  {
+   "name": "spr_temple",
+   "kind": "sprite",
+   "prompt": "Hindu pagoda temple with golden roof ornament and carved wooden struts"
+  },
+  {
+   "name": "spr_gompa",
+   "kind": "sprite",
+   "prompt": "Himalayan monastery gompa, whitewashed and red with golden roof ornaments and prayer wheels"
+  },
+  {
+   "name": "spr_dam",
+   "kind": "sprite",
+   "prompt": "concrete hydropower dam holding a small blue reservoir with a penstock pipe and a powerhouse"
+  },
+  {
+   "name": "spr_stupa",
+   "kind": "sprite",
+   "prompt": "small white Buddhist stupa with golden spire and strings of prayer flags"
+  },
+  {
+   "name": "spr_park",
+   "kind": "sprite",
+   "prompt": "one-horned rhino and a tiger standing together among tall grass and a few sal trees"
+  },
+  {
+   "name": "spr_camp",
+   "kind": "sprite",
+   "prompt": "Everest base camp: colourful expedition tents on glacier rubble with a stone cairn and prayer flags"
+  },
+  {
+   "name": "spr_pokhara",
+   "kind": "sprite",
+   "prompt": "Pokhara lakeside city: a small blue lake with colourful boats and a tiny island temple, white and pastel buildings and cafes along the shore, with the snowy fishtail Machapuchare peak rising behind"
+  },
+  {
+   "name": "spr_biratnagar",
+   "kind": "sprite",
+   "prompt": "Biratnagar industrial Terai city: brick jute mills with tall chimneys, warehouses, concrete mid-rise buildings and a few trees"
+  },
+  {
+   "name": "spr_birgunj",
+   "kind": "sprite",
+   "prompt": "Birgunj border trade city: a white clock tower in the middle, warehouses, a dry port with container stacks and decorated trucks"
+  },
+  {
+   "name": "spr_bharatpur",
+   "kind": "sprite",
+   "prompt": "Bharatpur modern Terai city: wide streets, a hospital, mid-rise pastel buildings, green trees and a small park"
+  },
+  {
+   "name": "spr_butwal",
+   "kind": "sprite",
+   "prompt": "Butwal market city at the foot of green hills: dense mid-rise shops, a highway bridge, a temple on a small hill"
+  },
+  {
+   "name": "spr_dharan",
+   "kind": "sprite",
+   "prompt": "Dharan hill-foot city: houses climbing a green hill with a hilltop Dantakali temple, trees and a clock tower"
+  },
+  {
+   "name": "spr_hetauda",
+   "kind": "sprite",
+   "prompt": "Hetauda industrial city: a cement factory with chimney and silos, brick houses and a railway siding"
+  },
+  {
+   "name": "spr_nepalgunj",
+   "kind": "sprite",
+   "prompt": "Nepalgunj Terai border city: busy bazaar, a mosque with minarets, a Hindu temple and brick houses"
+  },
+  {
+   "name": "spr_dhangadhi",
+   "kind": "sprite",
+   "prompt": "Dhangadhi planned Terai city: wide boulevard, low brick and concrete buildings with flat roofs, palm trees"
+  },
+  {
+   "name": "spr_itahari",
+   "kind": "sprite",
+   "prompt": "Itahari junction town: a highway flyover with traffic, shops, mid-rise buildings and billboards"
+  },
+  {
+   "name": "spr_tansen",
+   "kind": "sprite",
+   "prompt": "Tansen hill town: old white Rani Mahal palace on a ridge, steep cobbled streets, traditional brick houses with tin roofs"
+  },
+  {
+   "name": "spr_gorkha",
+   "kind": "sprite",
+   "prompt": "Gorkha hill palace fort: a white hilltop palace fort with a temple and stone steps above a small town"
+  },
+  {
+   "name": "spr_dhulikhel",
+   "kind": "sprite",
+   "prompt": "Dhulikhel hill town: Newari brick houses and a pagoda temple on a ridge with a teahouse"
+  },
+  {
+   "name": "spr_namche",
+   "kind": "sprite",
+   "prompt": "Namche Bazaar Sherpa town: stone houses with blue and green roofs climbing a horseshoe slope, a stupa and prayer flags"
+  },
+  {
+   "name": "spr_surkhet",
+   "kind": "sprite",
+   "prompt": "Surkhet valley city: low concrete buildings, a temple and market, with trees and a small river-side park"
+  },
+  {
+   "name": "spr_janakpur_city",
+   "kind": "sprite",
+   "prompt": "Janakpur city: a large pond with stepped ghats, white temples and brick houses around it"
+  },
+  {
+   "name": "spr_town_newari_b",
+   "kind": "sprite",
+   "prompt": "Newari brick town: dense three-storey red-brick townhouses around a courtyard with a small shrine and a tree"
+  },
+  {
+   "name": "spr_town_newari_c",
+   "kind": "sprite",
+   "prompt": "Newari hill town: brick houses with carved wooden windows, a two-tier pagoda temple and a stone water spout"
+  },
+  {
+   "name": "spr_city_modern_b",
+   "kind": "sprite",
+   "prompt": "modern Nepali city centre: glass and concrete mid-rise towers, a mall, rooftop signs, a few trees"
+  },
+  {
+   "name": "spr_city_modern_c",
+   "kind": "sprite",
+   "prompt": "busy Nepali city block: pastel concrete buildings with balconies, hanging wires and shop awnings"
+  },
+  {
+   "name": "spr_village_hill_b",
+   "kind": "sprite",
+   "prompt": "hill village of 4 stone houses with thatched roofs, firewood stacks, a prayer-flag pole and a mule"
+  },
+  {
+   "name": "spr_village_hill_c",
+   "kind": "sprite",
+   "prompt": "hill village of 5 mud houses with red tin roofs on a ridge, with a small temple and a big tree"
+  },
+  {
+   "name": "spr_village_terai_b",
+   "kind": "sprite",
+   "prompt": "Terai village of 4 mud-plastered houses with painted walls, haystacks, a pond and a bullock cart"
+  },
+  {
+   "name": "spr_village_terai_c",
+   "kind": "sprite",
+   "prompt": "Terai village of 5 brick houses with tin roofs, mango trees and a water pump"
+  },
+  {
+   "name": "spr_village_sherpa_b",
+   "kind": "sprite",
+   "prompt": "high Himalayan hamlet of 4 stone houses with flat roofs, firewood stacks and a prayer wheel house"
+  },
+  {
+   "name": "spr_town_terai",
+   "kind": "sprite",
+   "prompt": "Terai market town: brick two-storey shops with signboards, a temple and a bus stand"
+  },
+  {
+   "name": "spr_rock_mtn_b",
+   "kind": "sprite",
+   "prompt": "steep grey granite mountain with a jagged ridge, scree and a few scattered pines, sunlit left side"
+  },
+  {
+   "name": "spr_rock_mtn_c",
+   "kind": "sprite",
+   "prompt": "brown-grey rocky mountain with layered cliffs, boulder fields and dry grass patches, low snow on the top"
+  },
+  {
+   "name": "spr_rock_mtn_d",
+   "kind": "sprite",
+   "prompt": "dark rounded rocky mountain with grassy slopes below and rock crags above, a small waterfall"
+  },
+  {
+   "name": "spr_desert_mtn_a",
+   "kind": "sprite",
+   "prompt": "ochre and red eroded Trans-Himalayan desert mesa with layered cliffs and gullies, no vegetation"
+  },
+  {
+   "name": "spr_desert_mtn_b",
+   "kind": "sprite",
+   "prompt": "pale sandy-brown desert mountain with wind-carved ridges and a tiny whitewashed chorten on a ledge"
+  },
+  {
+   "name": "spr_desert_mtn_c",
+   "kind": "sprite",
+   "prompt": "orange-brown eroded badland pinnacles and cliffs of Upper Mustang, dry and barren"
+  },
+  {
+   "name": "spr_peak_d",
+   "kind": "sprite",
+   "prompt": "tall Himalayan snow summit with a sharp ridge, steep ice walls and swirling cloud wisps at its base"
+  },
+  {
+   "name": "spr_peak_e",
+   "kind": "sprite",
+   "prompt": "rounded snowy Himalayan dome mountain with a glacier tongue flowing down one side"
+  },
+  {
+   "name": "spr_hill_c",
+   "kind": "sprite",
+   "prompt": "green rolling hill with terraced fields on one side and a forest on the other"
+  },
+  {
+   "name": "spr_hill_d",
+   "kind": "sprite",
+   "prompt": "grassy hill with rhododendron shrubs, boulders and a winding footpath"
+  },
+  {
+   "name": "spr_pokhara_town",
+   "kind": "sprite",
+   "prompt": "Pokhara lakeside town strip: a row of white and pastel two to four storey hotels and cafes along a promenade with trees and prayer flags, the snowy fishtail Machapuchare peak rising behind, absolutely no water and no lake in the image"
+  },
+  {
+   "name": "spr_boats",
+   "kind": "sprite",
+   "prompt": "three small colourful wooden paddle boats (red, yellow and blue) floating close together, seen from above at an angle, with tiny white ripples around them, no land"
+  },
+  {
+   "name": "spr_barahi",
+   "kind": "sprite",
+   "prompt": "a tiny round green island with the two-tier white and red Tal Barahi pagoda temple and two trees, with a thin ring of shallow water around it, small"
+  }
+ ]
+}

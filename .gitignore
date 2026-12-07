@@ -1,0 +1,17 @@
+# Raw downloads and model renders are regenerable and too large for git:
+#   data/raw/  -> fetched by pipeline/*_download.py (1.5 GB, incl. a 396 MB .osm.pbf)
+#   art/raw/   -> painted by tools/gen_art.py (245 MB of PNGs)
+# Their processed outputs live in data/grid|layers|points|tables and web/art, which are tracked.
+data/raw/
+art/raw/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS / editor
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/

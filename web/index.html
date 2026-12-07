@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nepal Civ</title>
+<meta name="description" content="Nepal as a 4X strategy map, drawn from real public data: census, GDP, crops, hydropower, wonders, hazards.">
+<meta name="theme-color" content="#131e2a">
+<link rel="icon" type="image/svg+xml" href="art/ui/flag-nepal.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header id="topbar">
+  <button id="btn-home" class="brand" title="Home view (H)">
+    <img class="brand-flag" src="art/ui/flag-nepal.svg" alt="" width="22" height="27">
+    <span>NEPAL</span>
+  </button>
+  <div id="stats"></div>
+  <div class="search-wrap">
+    <input id="search" type="search" placeholder="Search  /" autocomplete="off" aria-label="Search">
+    <div id="search-res"></div>
+  </div>
+  <div id="turn"></div>
+  <nav class="tb-btns">
+    <button id="btn-civs" title="The seven provinces as civilizations">🏳️ <span>Civs</span></button>
+    <button id="btn-adv" title="Advisors">👥 <span>Advisors</span></button>
+    <button id="btn-exp" title="Explorer">🧭 <span>Explorer</span></button>
+    <a id="btn-3d" class="tb-link" href="3d/" title="Open the 3D relief map">3D</a>
+    <button id="btn-help" title="Help, methods and sources (?)">?</button>
+  </nav>
+</header>
+<main>
+  <canvas id="map" aria-label="Hex map of Nepal"></canvas>
+  <aside id="dock" aria-label="Advisors"></aside>
+  <aside id="panel" aria-label="Details"></aside>
+  <div id="bottom">
+    <div id="legend"></div>
+    <div id="lenspicker"></div>
+    <div id="lensdock"></div>
+  </div>
+  <div id="tooltip"></div>
+</main>
+<div id="help" class="modal" role="dialog" aria-modal="true" aria-label="Help">
+  <div class="modal-box">
+    <button id="help-close" class="x" title="Close" aria-label="Close help">×</button>
+    <h2>Nepal Civ — the Almanac</h2>
+    <div id="help-body"></div>
+  </div>
+</div>
+<div id="loading" role="status" aria-live="polite">
+  <div class="ld-sky"></div>
+  <div class="ld-art" id="ld-art"></div>
+  <svg class="ld-ridge" viewBox="0 0 1200 220" preserveAspectRatio="none" aria-hidden="true">
+    <path class="r3" d="M0 220V150l90-30 70 25 110-70 80 40 120-95 90 70 100-40 80 55 110-85 120 90 90-30 100 45 130-60V220z"/>
+    <path class="r2" d="M0 220V170l120-40 90 35 150-60 70 45 130-55 110 60 120-30 100 40 110-45 100 35V220z"/>
+    <path class="r1" d="M0 220V190l140-25 110 20 160-30 120 25 140-20 130 25 120-15 130 20V220z"/>
+  </svg>
+  <div class="ld-card">
+    <img class="ld-flag" src="art/ui/flag-nepal.svg" alt="Flag of Nepal" width="62" height="76">
+    <h1 class="ld-title">NEPAL CIV</h1>
+    <div class="ld-sub">The Himalayan Republic, drawn from real data</div>
+    <div class="ld-bar" aria-hidden="true"><i id="ld-fill"></i></div>
+    <div id="loading-msg">Surveying the Himalaya…</div>
+    <div id="ld-tip"></div>
+  </div>
+</div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

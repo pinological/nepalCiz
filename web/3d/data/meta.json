@@ -1,0 +1,15 @@
+{
+ "projection": "+proj=laea +lat_0=28.3 +lon_0=84.1 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs",
+ "xmin": -489.53,
+ "xmax": 496.458,
+ "ymin": -301.998,
+ "ymax": 334.669,
+ "heightW": 1400,
+ "heightH": 904,
+ "colorW": 2800,
+ "colorH": 1808,
+ "kmPerPx": 0.70428,
+ "hMin": 20.0,
+ "hMax": 8690.0,
+ "vertExaggerationHint": 1.8
+}

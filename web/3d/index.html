@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nepal Civ 3D</title>
+<meta name="description" content="Nepal as a real 3D relief map: the Himalaya at true shape, with census, economy, hazards and heritage draped on the land. City View and advisors included.">
+<meta name="theme-color" content="#101a26">
+<link rel="icon" type="image/svg+xml" href="../art/ui/flag-nepal.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&display=swap">
+<link rel="stylesheet" href="panels.css">
+<link rel="stylesheet" href="3d.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+</head>
+<body>
+<canvas id="gl" aria-label="3D relief map of Nepal"></canvas>
+<div id="labels" aria-hidden="true"></div>
+
+<header id="bar">
+  <a class="brand3" href="./" title="Nepal Civ 3D"><img src="../art/ui/flag-nepal.svg" alt="" width="20" height="24"><span>NEPAL <i>3D</i></span></a>
+  <div class="sw"><input id="q" type="search" placeholder="Search a place…" autocomplete="off" aria-label="Search a city or district"><div id="qres"></div></div>
+  <button id="t-adv" title="The council of advisors (and the Explorer)">Advisors</button>
+  <label class="ctl lens"><span>Lens</span><select id="lens" aria-label="Lens"></select></label>
+  <label class="ctl"><span class="sl">Strength</span><input id="strength" title="Lens strength" type="range" min="0" max="100" value="78" aria-label="Lens strength"></label>
+  <label class="ctl"><span class="sl">Height ×</span><input id="vex" title="Vertical exaggeration" type="range" min="10" max="50" value="22" aria-label="Vertical exaggeration"><b id="vexv">2.2</b></label>
+  <div class="tg" role="group" aria-label="Layers">
+    <button id="t-labels" class="on" title="Place names">Names</button>
+    <button id="t-borders" class="on" title="Province borders">Borders</button>
+    <button id="t-grid" title="Hex grid">Hex grid</button>
+    <button id="t-spin" title="Slow orbit">Orbit</button>
+  </div>
+  <button id="reset" title="Reset the view">Home</button>
+  <a class="to2d" href="../" title="The 2D hex map">2D map</a>
+</header>
+
+<div id="legend"></div>
+<div id="card" role="dialog" aria-live="polite"></div>
+<div id="hint">Drag to orbit · right-drag to pan · wheel to zoom · click the land or a city for details</div>
+
+<!-- the 2D app's panels (City View, advisors, Explorer) live in here; their stylesheet is scoped to .ui3d (panels.css) -->
+<div class="ui3d">
+  <aside id="dock" aria-label="Advisors"></aside>
+  <aside id="panel" aria-label="Details"></aside>
+</div>
+
+<div id="loading" role="status" aria-live="polite">
+  <div class="ld-sky"></div>
+  <div class="ld-card">
+    <img class="ld-flag" src="../art/ui/flag-nepal.svg" alt="" width="62" height="76">
+    <h1 class="ld-title">NEPAL <i>3D</i></h1>
+    <div class="ld-sub">Raising the Himalaya from real elevation data</div>
+    <div class="ld-bar"><i id="ld-fill"></i></div>
+    <div id="ld-msg">Loading…</div>
+  </div>
+</div>
+<script type="module" src="viewer.js"></script>
+</body>
+</html>

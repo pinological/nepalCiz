@@ -1,0 +1,110 @@
+[
+ {
+  "id": "osm_protected_areas",
+  "name": "OpenStreetMap protected areas (boundary=protected_area/national_park, leisure=nature_reserve)",
+  "publisher": "OpenStreetMap contributors (Overpass API)",
+  "url": "https://www.openstreetmap.org/",
+  "license": "ODbL 1.0",
+  "year": 2026,
+  "notes": "Polygons matched by name to the 20 DNPWC protected areas; buffer zones by 'Buffer' in name. Areas computed in LAEA, clipped to Nepal."
+ },
+ {
+  "id": "osm_glaciers",
+  "name": "OpenStreetMap glaciers (natural=glacier)",
+  "publisher": "OpenStreetMap contributors",
+  "url": "https://www.openstreetmap.org/",
+  "license": "ODbL 1.0",
+  "year": 2026,
+  "notes": "Clipped to Nepal; RGI/ICIMOD inventories need registration so OSM used; compare ICIMOD 2014 total 3,902 km2."
+ },
+ {
+  "id": "osm_worship",
+  "name": "OpenStreetMap places of worship (amenity=place_of_worship)",
+  "publisher": "OpenStreetMap contributors",
+  "url": "https://www.openstreetmap.org/",
+  "license": "ODbL 1.0",
+  "year": 2026,
+  "notes": "religion tag; untagged features classified by name keywords (mandir, gompa, masjid, church...). Pilgrimage site coordinates from OSM where a matching name lies within 5 km of the reference location."
+ },
+ {
+  "id": "osm_hiking_routes",
+  "name": "OpenStreetMap hiking routes (route=hiking/foot relations)",
+  "publisher": "OpenStreetMap contributors",
+  "url": "https://www.openstreetmap.org/",
+  "license": "ODbL 1.0",
+  "year": 2026,
+  "notes": "Includes Great Himalaya Trail segments, Annapurna Circuit, Everest Base Camp, Langtang, Manaslu etc. where mapped."
+ },
+ {
+  "id": "osm_peaks",
+  "name": "OpenStreetMap peaks (natural=peak)",
+  "publisher": "OpenStreetMap contributors",
+  "url": "https://www.openstreetmap.org/",
+  "license": "ODbL 1.0",
+  "year": 2026,
+  "notes": "Coordinates for Himalayan Database peaks (matched by name, height within 250 m)."
+ },
+ {
+  "id": "himalayan_database",
+  "name": "The Himalayan Database (peaks, expeditions)",
+  "publisher": "The Himalayan Database (Elizabeth Hawley archive), himalayandatabase.com",
+  "url": "https://www.himalayandatabase.com/downloads.html",
+  "license": "Free download; cite The Himalayan Database",
+  "year": 2025,
+  "notes": "peaks.DBF + exped.DBF read with dbfread; summiters = SMTMEMBERS + SMTHIRED; deaths = MDEATHS + HDEATHS; expeditions through 2025. Covers Nepal peaks and border peaks (incl. Tibet-side expeditions)."
+ },
+ {
+  "id": "wikidata_whs",
+  "name": "Wikidata: World Heritage Site components in Nepal (P757) and mountains >=6000 m",
+  "publisher": "Wikidata",
+  "url": "https://query.wikidata.org/",
+  "license": "CC0",
+  "year": 2026,
+  "notes": "Kathmandu Valley 121bis-001..007, Lumbini 666, Chitwan 284, Sagarmatha 120 with coordinates; mountain coordinates are a fallback for peak locations."
+ },
+ {
+  "id": "unesco_tentative",
+  "name": "UNESCO World Heritage tentative list - Nepal (15 sites)",
+  "publisher": "UNESCO World Heritage Centre",
+  "url": "https://whc.unesco.org/en/statesparties/np",
+  "license": "UNESCO website terms",
+  "year": 2019,
+  "notes": "transcribed: list as reproduced on en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Nepal (whc.unesco.org blocked automated access). Located at the local level containing the site (derived)."
+ },
+ {
+  "id": "nts_2024",
+  "name": "Nepal Tourism Statistics 2024",
+  "publisher": "Ministry of Culture, Tourism and Civil Aviation, Government of Nepal",
+  "url": "https://giwmscdnone.gov.np/media/pdf_upload/Nepal%20tourism%20statistics%202024_gdm4eag.pdf",
+  "license": "Government publication",
+  "year": 2025,
+  "notes": "transcribed: Table 5.5 foreign visitors to national parks & conservation areas 2016-2024 (p.47, from DNPWC; column sums verified against the printed totals); Table 5.2 restricted-area trekkers (p.44, Dept of Immigration); Tables 6.1-6.3 Pashupati (excl. Indians) and Lumbini (Indian + third-country) visitors (p.61-62). Nepali domestic visitors are not included."
+ },
+ {
+  "id": "tiger_census",
+  "name": "Status of Tigers and Prey in Nepal 2022 and 2026 (national tiger surveys)",
+  "publisher": "DNPWC & Department of Forests and Soil Conservation, Government of Nepal",
+  "url": "https://kathmandupost.com/national/2022/07/29/nepal-s-tiger-population-reaches-355 ; https://iucn.org/node/47474",
+  "license": "Government statistic",
+  "year": 2026,
+  "notes": "transcribed: 2022 - Chitwan 128, Bardiya 125, Parsa 41, Banke 25, Shuklaphanta 36 (355); 2026 - Chitwan 145, Bardiya 112, Parsa 71, Banke 51, Shuklaphanta 50 (429)."
+ },
+ {
+  "id": "rhino_count_2021",
+  "name": "National Rhino Count 2021",
+  "publisher": "DNPWC / NTNC, Government of Nepal",
+  "url": "https://www.ntnc.org.np/news/752-one-horned-rhinos-nepal-determined-national-rhino-count-2021",
+  "license": "Government statistic",
+  "year": 2021,
+  "notes": "transcribed: Chitwan 694, Bardiya 38, Shuklaphanta 17, Parsa 3 (752). The 2026 count had not been completed at build time."
+ },
+ {
+  "id": "icimod_glacial_lakes_2020",
+  "name": "Inventory of glacial lakes and identification of potentially dangerous glacial lakes in the Koshi, Gandaki, and Karnali river basins of Nepal, the Tibet Autonomous Region of China, and India",
+  "publisher": "ICIMOD and UNDP (2020)",
+  "url": "https://nepal.un.org/sites/default/files/2020-10/Inventory_Glacial_Lakes_2020_Full2.pdf",
+  "license": "CC BY-NC-ND 4.0",
+  "year": 2020,
+  "notes": "Table 5.6 (47 PDGLs) parsed from the PDF text; lake coordinates decoded from the GLxxxxxxEyyyyyN lake IDs."
+ }
+]

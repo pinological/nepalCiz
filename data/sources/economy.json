@@ -1,0 +1,83 @@
+[
+ {
+  "id": "nso_national_accounts_2025_26",
+  "name": "National Accounts Statistics of Nepal 2025/26 (Annex II: provincial GDP by industry, current prices)",
+  "publisher": "National Statistics Office (NSO), Government of Nepal",
+  "url": "https://giwmscdnone.gov.np/media/pdf_upload/National%20Accounts%20Statistics%20of%20Nepal%202025_26_oszafcl.pdf",
+  "license": "Government of Nepal public data",
+  "year": 2026,
+  "notes": "Tables 1.1-1.7 parsed from the PDF text; 2024/25 revised used, 2025/26 preliminary kept for reference. Madhesh Table 1.2 taxes/GDP rows are misprinted (shifted a year); Madhesh taxes re-derived as GDP_basic x the common provincial taxes/GVA ratio, which reproduces the national 2024/25R GDP of Table 8 (6,199,865 Rs m)."
+ },
+ {
+  "id": "census2021_nso",
+  "name": "National Population and Housing Census 2021 results (economic activity, industry, occupation; household absentees)",
+  "publisher": "National Statistics Office (NSO), Nepal",
+  "url": "https://censusresults.nsonepal.gov.np/ (API https://censusapi.cbs.gov.np/api/v1)",
+  "license": "Government of Nepal public data",
+  "year": 2021,
+  "notes": "District and local-level JSON from the official results API (/economic, /map)."
+ },
+ {
+  "id": "moald_sina_2078_79",
+  "name": "Statistical Information on Nepalese Agriculture 2078/79 (2021/22)",
+  "publisher": "Ministry of Agriculture and Livestock Development (MoALD)",
+  "url": "https://moald.gov.np/wp-content/uploads/2023/08/Statistical-Information-on-Nepalese-Agriculture-2078-79-2021-22.pdf",
+  "license": "Government of Nepal public data",
+  "year": 2022,
+  "notes": "Archived copy (web.archive.org); district tables 1.3-1.6, 2.3, 2.8, 2.9, 2.13, 4.3, 4.4, 7.3 parsed from PDF text."
+ },
+ {
+  "id": "moctca_nts_2023",
+  "name": "Nepal Tourism Statistics 2023, Table 5.5 foreign visitors to national parks and conservation areas 2016-2023",
+  "publisher": "Ministry of Culture, Tourism and Civil Aviation (data: DNPWC)",
+  "url": "https://www.tourism.gov.np/files/statistics/29.pdf",
+  "license": "Government of Nepal public data",
+  "year": 2024,
+  "notes": "Archived copy (web.archive.org 2024-08-14). Locations from OSM protected-area centres."
+ },
+ {
+  "id": "nhdr_2014",
+  "name": "Nepal Human Development Report 2014: district GDP/per-capita income and HDI (2011)",
+  "publisher": "National Planning Commission / UNDP, via OpenNepal",
+  "url": "http://data.opennepal.net/content/district-wise-per-capita-gross-national-income-2014",
+  "license": "CC BY (OpenNepal)",
+  "year": 2014,
+  "notes": "OpenNepal CSVs retrieved from web.archive.org; 75 old districts, Nawalparasi/Rukum split by 2021 population."
+ },
+ {
+  "id": "nlss4_2022_23",
+  "name": "Nepal Living Standards Survey IV 2022/23: household and per-capita income by province",
+  "publisher": "National Statistics Office (NSO)",
+  "url": "https://data.nsonepal.gov.np/dataset/b6c3c19b-4b15-44bf-8653-1571e76dad14",
+  "license": "Government of Nepal public data",
+  "year": 2024,
+  "notes": "Table 12.1.3 (archived copy; portal unreachable at build time)."
+ },
+ {
+  "id": "ophi_global_mpi_2025",
+  "name": "Global Multidimensional Poverty Index 2025, subnational results (Nepal provinces, MICS 2024-25)",
+  "publisher": "OPHI / UNDP (via HDX)",
+  "url": "https://data.humdata.org/dataset/global-mpi",
+  "license": "CC BY 3.0 IGO",
+  "year": 2025,
+  "notes": ""
+ },
+ {
+  "id": "worldpop_2021_constrained",
+  "name": "WorldPop Global2 2021 constrained population, Nepal 1 km (R2025A)",
+  "publisher": "WorldPop, University of Southampton",
+  "url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2021/NPL/v1/1km_ua/constrained/",
+  "license": "CC BY 4.0",
+  "year": 2025,
+  "notes": "Used only as within-district weights."
+ },
+ {
+  "id": "osm_overpass_economy",
+  "name": "OpenStreetMap: banks, ATMs, money transfer, lodging, industrial land use, marketplaces, protected areas",
+  "publisher": "OpenStreetMap contributors (Overpass API)",
+  "url": "https://overpass-api.de/",
+  "license": "ODbL 1.0",
+  "year": 2026,
+  "notes": "Completeness varies strongly by region; counts are a lower bound."
+ }
+]
