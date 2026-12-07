@@ -1,0 +1,7 @@
+# Cloudflare Workers (static assets) - publishes the site in web/, which is the whole app.
+# Without this file `wrangler deploy` guesses an asset directory and picks preview/ (the dev grid page).
+name = "nepalciz"
+compatibility_date = "2026-12-01"
+
+[assets]
+directory = "./web"
